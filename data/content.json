@@ -1,0 +1,414 @@
+{
+  "weeks": [
+    {
+      "week": 1,
+      "title": "บทนำและภาพรวม IoT",
+      "type": "lecture",
+      "clos": ["CLO1"],
+      "overview": [
+        "อินเทอร์เน็ตของสรรพสิ่ง (Internet of Things: IoT) หมายถึงเครือข่ายของวัตถุทางกายภาพที่ฝังด้วยเซนเซอร์ ซอฟต์แวร์ และเทคโนโลยีการสื่อสาร เพื่อให้สามารถเชื่อมต่อและแลกเปลี่ยนข้อมูลกับอุปกรณ์และระบบอื่นผ่านอินเทอร์เน็ต คำว่า Internet of Things ถูกบัญญัติขึ้นครั้งแรกโดย Kevin Ashton นักวิจัยชาวอังกฤษในปี ค.ศ. 1999 ขณะทำงานที่ Procter & Gamble เพื่ออธิบายระบบที่ใช้ RFID เชื่อมต่อห่วงโซ่อุปทาน (Ashton, 2009) ต่อมาแนวคิดนี้ขยายออกไปครอบคลุมอุปกรณ์ที่หลากหลายมากขึ้น ตั้งแต่เครื่องใช้ไฟฟ้าในบ้าน ยานพาหนะ โรงงานอุตสาหกรรม ไปจนถึงระบบโครงสร้างพื้นฐานของเมือง",
+        "สถาปัตยกรรมของระบบ IoT โดยทั่วไปแบ่งออกเป็น 3 ชั้นหลัก ได้แก่ (1) Perception Layer หรือชั้นรับรู้ ซึ่งประกอบด้วยเซนเซอร์และแอคชูเอเตอร์ที่ทำหน้าที่ตรวจวัดค่าและปฏิสัมพันธ์กับสภาพแวดล้อมทางกายภาพ (2) Network Layer หรือชั้นเครือข่าย ทำหน้าที่รับส่งข้อมูลผ่านโปรโตคอลต่าง ๆ เช่น WiFi, BLE, LoRa และ NB-IoT และ (3) Application Layer หรือชั้นแอปพลิเคชัน ที่ประมวลผลและนำเสนอข้อมูลแก่ผู้ใช้งาน (Atzori et al., 2010) บางแหล่งขยายเป็น 5 ชั้น โดยเพิ่ม Processing Layer และ Business Layer เข้าไปด้วย",
+        "ปัจจุบัน IoT มีบทบาทสำคัญในหลายภาคส่วน ตั้งแต่อุตสาหกรรมการผลิต (Industrial IoT/IIoT) การเกษตรแม่นยำ (Precision Agriculture) ระบบสาธารณสุข (Healthcare IoT) การขนส่ง และเมืองอัจฉริยะ (Smart City) รายงานของ Ericsson Mobility Report คาดการณ์ว่าจำนวนอุปกรณ์ IoT ที่เชื่อมต่อทั่วโลกจะสูงถึง 35 พันล้านเครื่องภายในปี ค.ศ. 2030 ซึ่งชี้ให้เห็นถึงการเติบโตของระบบนิเวศ IoT และความสำคัญของการเข้าใจสถาปัตยกรรมและหลักการพื้นฐาน (ITU-T Y.2060, 2012)"
+      ],
+      "key_concepts": [
+        {"term": "Internet of Things (IoT)", "definition": "เครือข่ายของวัตถุทางกายภาพที่ฝังด้วยเซนเซอร์ ซอฟต์แวร์ และระบบสื่อสาร เพื่อรวบรวมและแลกเปลี่ยนข้อมูลผ่านอินเทอร์เน็ต"},
+        {"term": "Perception Layer", "definition": "ชั้นล่างสุดของสถาปัตยกรรม IoT ทำหน้าที่รับรู้ข้อมูลจากสภาพแวดล้อมผ่านเซนเซอร์และแอคชูเอเตอร์"},
+        {"term": "Network Layer", "definition": "ชั้นกลางทำหน้าที่รับส่งข้อมูลระหว่างอุปกรณ์ IoT และเซิร์ฟเวอร์ผ่านโปรโตคอลไร้สายและอินเทอร์เน็ต"},
+        {"term": "Application Layer", "definition": "ชั้นบนสุดที่ประมวลผลข้อมูลและนำเสนอผ่าน Dashboard หรือแอปพลิเคชันสำหรับผู้ใช้งาน"},
+        {"term": "RFID", "definition": "Radio Frequency Identification เทคโนโลยีระบุตัวตนผ่านคลื่นวิทยุ เป็นพื้นฐานของแนวคิด IoT ยุคแรก"},
+        {"term": "Actuator", "definition": "อุปกรณ์ที่แปลงสัญญาณไฟฟ้าเป็นการกระทำทางกายภาพ เช่น มอเตอร์ Relay วาล์ว ตัวอย่างตรงข้ามกับเซนเซอร์"}
+      ],
+      "references": [
+        {"type": "article", "citation": "Ashton, K. (2009). That 'Internet of Things' Thing. RFID Journal, 22(7), 97–114.", "url": "https://www.rfidjournal.com/that-internet-of-things-thing"},
+        {"type": "article", "citation": "Atzori, L., Iera, A., & Morabito, G. (2010). The Internet of Things: A survey. Computer Networks, 54(15), 2787–2805. https://doi.org/10.1016/j.comnet.2010.05.010", "url": "https://doi.org/10.1016/j.comnet.2010.05.010"},
+        {"type": "standard", "citation": "ITU-T Y.2060. (2012). Overview of the Internet of Things. International Telecommunication Union.", "url": "https://www.itu.int/rec/T-REC-Y.2060-201206-I/en"},
+        {"type": "book", "citation": "Buyya, R., & Dastjerdi, A.V. (Eds.). (2016). Internet of Things: Principles and Paradigms (Ch. 1–2). Morgan Kaufmann.", "url": ""},
+        {"type": "report", "citation": "Rose, K., Eldridge, S., & Chapin, L. (2015). The Internet of Things: An Overview. Internet Society.", "url": "https://www.internetsociety.org/resources/doc/2015/iot-overview/"}
+      ]
+    },
+    {
+      "week": 2,
+      "title": "ฮาร์ดแวร์และอุปกรณ์ IoT",
+      "type": "lecture",
+      "clos": ["CLO1"],
+      "overview": [
+        "ฮาร์ดแวร์เป็นหัวใจสำคัญของระบบ IoT โดยสามารถแบ่งอุปกรณ์ประมวลผลหลักออกเป็น 2 กลุ่ม ได้แก่ Microcontroller Unit (MCU) และ Single-Board Computer (SBC) MCU เช่น ESP32 และ Arduino ถูกออกแบบมาเพื่อทำงานเฉพาะทาง มีการใช้พลังงานต่ำ เหมาะสำหรับงานที่ต้องการประมวลผลข้อมูลเซนเซอร์และควบคุมแอคชูเอเตอร์แบบ Real-time ในขณะที่ SBC เช่น Raspberry Pi 4 มีความสามารถสูงกว่า รันระบบปฏิบัติการ Linux ได้ เหมาะสำหรับงาน Edge Computing และการประมวลผลที่ซับซ้อนมากขึ้น",
+        "ESP32 เป็นไมโครคอนโทรลเลอร์ที่ได้รับความนิยมสูงสุดในโลก IoT ผลิตโดย Espressif Systems ประกอบด้วย Dual-core Xtensa LX6 processor ความเร็ว 240 MHz, RAM 520 KB, Flash 4 MB, รองรับ WiFi 802.11 b/g/n และ Bluetooth 4.2/5.0 พร้อม GPIO 34 ขา, ADC 12-bit จำนวน 18 ช่อง, DAC 8-bit 2 ช่อง, I2C, SPI, UART และ I2S สำหรับ Raspberry Pi 4 ใช้ CPU ARM Cortex-A72 Quad-core 1.8 GHz, RAM สูงสุด 8 GB, USB 3.0, Gigabit Ethernet และรัน Raspberry Pi OS (Debian-based) ทำให้รองรับไลบรารี Python และเครื่องมือ Linux ต่าง ๆ ได้อย่างครบถ้วน (Kolban, 2017; Upton & Halfacree, 2016)",
+        "เซนเซอร์ที่ใช้ในรายวิชานี้ ได้แก่ DHT22 (วัดอุณหภูมิ –40 ถึง +80°C ความแม่นยำ ±0.5°C และความชื้นสัมพัทธ์ 0–100% ±2–5%), BMP280 (วัดความกดอากาศและอุณหภูมิ ติดต่อผ่าน I2C/SPI), PIR Motion Sensor (ตรวจจับการเคลื่อนไหวโดยวัดรังสีอินฟราเรด ระยะ 7 เมตร), HC-SR04 Ultrasonic Sensor (วัดระยะทาง 2–400 cm ด้วยคลื่นเสียง) แอคชูเอเตอร์ที่ใช้ ได้แก่ LED, Relay Module (ควบคุมอุปกรณ์ AC 220V ด้วยสัญญาณ 5V) การเลือกเซนเซอร์ที่เหมาะสมต้องพิจารณา ความแม่นยำ ช่วงการวัด โปรโตคอลสื่อสาร และการใช้พลังงาน"
+      ],
+      "key_concepts": [
+        {"term": "ESP32", "definition": "ไมโครคอนโทรลเลอร์ Dual-core จาก Espressif รองรับ WiFi+Bluetooth ในตัว เหมาะสำหรับโปรเจก IoT ที่ต้องการการเชื่อมต่อไร้สาย"},
+        {"term": "Raspberry Pi 4", "definition": "Single-Board Computer ที่รัน Linux ได้ เหมาะสำหรับ Edge Computing และงานประมวลผลที่ซับซ้อน"},
+        {"term": "GPIO", "definition": "General Purpose Input/Output ขาสัญญาณอเนกประสงค์บน MCU/SBC ใช้รับและส่งสัญญาณดิจิทัลหรืออนาล็อก"},
+        {"term": "DHT22", "definition": "เซนเซอร์วัดอุณหภูมิและความชื้นรุ่นยอดนิยม ส่งข้อมูลผ่านสัญญาณดิจิทัล 1-Wire ความแม่นยำสูงกว่า DHT11"},
+        {"term": "I2C / SPI / UART", "definition": "โปรโตคอลสื่อสารแบบ Serial ระยะสั้นระหว่าง MCU กับเซนเซอร์/อุปกรณ์ต่อพ่วง I2C ใช้ 2 สาย SPI ใช้ 4 สาย UART ใช้ 2 สาย"},
+        {"term": "Relay Module", "definition": "อุปกรณ์สวิตช์ที่ควบคุมวงจรไฟฟ้ากำลังสูง (AC) ด้วยสัญญาณไฟฟ้าแรงดันต่ำ (DC 5V) จาก MCU"}
+      ],
+      "references": [
+        {"type": "book", "citation": "Kolban, N. (2017). Kolban's Book on ESP32. Leanpub. (ฟรีออนไลน์)", "url": "https://leanpub.com/kolban-ESP32"},
+        {"type": "book", "citation": "Upton, E., & Halfacree, G. (2016). Raspberry Pi User Guide (4th ed.). John Wiley & Sons.", "url": ""},
+        {"type": "web", "citation": "Espressif Systems. (2023). ESP32 Technical Reference Manual. Espressif.", "url": "https://www.espressif.com/sites/default/files/documentation/esp32_technical_reference_manual_en.pdf"},
+        {"type": "web", "citation": "Raspberry Pi Ltd. (2023). Raspberry Pi 4 Model B Datasheet.", "url": "https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-product-brief.pdf"},
+        {"type": "book", "citation": "Hanes, D., Salgueiro, G., Grossetete, P., Barton, R., & Henry, J. (2017). IoT Fundamentals: Networking Technologies, Protocols, and Use Cases (Ch. 1–3). Cisco Press.", "url": ""}
+      ]
+    },
+    {
+      "week": 3,
+      "title": "การเขียนโปรแกรม IoT — Lab 1",
+      "type": "lab",
+      "clos": ["CLO2"],
+      "overview": [
+        "การเขียนโปรแกรมสำหรับ IoT ด้วย Arduino framework เริ่มต้นจากการทำความเข้าใจโครงสร้างโปรแกรม 2 ฟังก์ชันหลัก ได้แก่ setup() ที่ทำงานครั้งเดียวตอนเริ่มต้น สำหรับกำหนดค่าเริ่มต้นและ Pin mode และ loop() ที่วนซ้ำตลอดเวลา ทำหน้าที่หลักของระบบ Arduino IDE เป็นเครื่องมือพัฒนาที่ใช้งานง่าย รองรับ ESP32 ผ่านการติดตั้ง ESP32 Board Package จาก Espressif และมีระบบ Library Manager ที่ช่วยติดตั้งไลบรารีเซนเซอร์ได้สะดวก",
+        "การเขียนโปรแกรมอ่านค่าเซนเซอร์ DHT22 ใช้ไลบรารี DHT sensor library โดย Adafruit ซึ่งจัดการโปรโตคอล 1-Wire และการแปลงข้อมูลดิบเป็นค่าอุณหภูมิและความชื้นให้โดยอัตโนมัติ ฟังก์ชัน dht.readTemperature() และ dht.readHumidity() จะคืนค่า float ที่พร้อมใช้งาน ค่า NaN (Not a Number) จะถูกส่งคืนเมื่อการอ่านผิดพลาด ควรตรวจสอบด้วย isnan() ก่อนนำไปใช้งานเสมอ การควบคุม LED และ Relay ใช้ฟังก์ชัน digitalWrite() กับ HIGH/LOW โดยต้องกำหนด pinMode(pin, OUTPUT) ไว้ใน setup() ก่อน",
+        "ใน Lab 1 นักศึกษาจะต่อวงจร DHT22 กับ ESP32 (Data → Pin 4, VCC → 3.3V, GND → GND พร้อม Pull-up resistor 10kΩ), ต่อ LED กับ Pin 2 ผ่าน Resistor 220Ω และ Relay Module กับ Pin 5 แล้วเขียนโปรแกรมให้ระบบอ่านค่าทุก 2 วินาที แสดงผลผ่าน Serial Monitor และเปิด Relay อัตโนมัติเมื่ออุณหภูมิเกิน 30°C โดยใช้ Threshold-based Control ซึ่งเป็นรูปแบบ Control Logic พื้นฐานที่สุดของระบบ IoT (Arduino Team, 2023)"
+      ],
+      "key_concepts": [
+        {"term": "Arduino Framework", "definition": "กรอบการพัฒนาโปรแกรมแบบ C++ ที่ซ่อนรายละเอียด Hardware นำมาใช้กับ MCU หลายตระกูลได้ รวมถึง ESP32"},
+        {"term": "setup() / loop()", "definition": "ฟังก์ชันหลัก 2 ตัวของ Arduino: setup() ทำงานครั้งเดียวตอนเริ่ม loop() ทำงานวนซ้ำตลอดไป"},
+        {"term": "pinMode() / digitalWrite()", "definition": "ฟังก์ชันควบคุม GPIO: pinMode กำหนดทิศทาง (INPUT/OUTPUT) digitalWrite ส่ง HIGH/LOW"},
+        {"term": "Threshold-based Control", "definition": "การควบคุมแบบง่ายที่ใช้ค่าขีดแบ่ง เช่น เปิดแอร์เมื่ออุณหภูมิ > 30°C เป็น Logic พื้นฐานของระบบอัตโนมัติ IoT"},
+        {"term": "Serial Monitor", "definition": "เครื่องมือใน Arduino IDE สำหรับรับส่งข้อมูลผ่าน UART ระหว่าง ESP32 กับคอมพิวเตอร์ ใช้ Debug โปรแกรม"},
+        {"term": "Pull-up Resistor", "definition": "ตัวต้านทานที่ดึงแรงดันสาย Data ให้อยู่ที่ HIGH เมื่อไม่มีสัญญาณ ป้องกันการอ่านค่าผิดพลาด"}
+      ],
+      "references": [
+        {"type": "web", "citation": "Arduino Team. (2023). Arduino Language Reference. Arduino.cc.", "url": "https://www.arduino.cc/reference/en/"},
+        {"type": "web", "citation": "Adafruit Industries. (2023). DHT sensor library Documentation. GitHub.", "url": "https://github.com/adafruit/DHT-sensor-library"},
+        {"type": "web", "citation": "Espressif Systems. (2023). Arduino core for the ESP32. GitHub.", "url": "https://github.com/espressif/arduino-esp32"},
+        {"type": "book", "citation": "Kolban, N. (2017). Kolban's Book on ESP32 (Ch. 3–5: GPIO, Sensors). Leanpub.", "url": "https://leanpub.com/kolban-ESP32"},
+        {"type": "web", "citation": "Random Nerd Tutorials. (2023). ESP32 with DHT22 — Complete Guide. randomnerdtutorials.com.", "url": "https://randomnerdtutorials.com/esp32-dht11-dht22-temperature-humidity-sensor-arduino-ide/"}
+      ]
+    },
+    {
+      "week": 4,
+      "title": "โปรโตคอลการสื่อสาร ส่วนที่ 1 — HTTP/REST/WebSocket",
+      "type": "lecture",
+      "clos": ["CLO1"],
+      "overview": [
+        "HTTP (Hypertext Transfer Protocol) เป็นโปรโตคอลพื้นฐานของ World Wide Web ทำงานบน TCP/IP แบบ Request-Response ใน IoT มีการใช้ HTTP เพื่อส่งข้อมูลเซนเซอร์ไปยัง API Server และรับคำสั่งจาก Cloud Platform REST (Representational State Transfer) คือสถาปัตยกรรมการออกแบบ API ที่นิยามโดย Roy Fielding ในวิทยานิพนธ์ปริญญาเอกปี ค.ศ. 2000 ที่ UC Irvine โดยยึดหลัก Stateless, Client-Server Separation และการใช้ HTTP Methods ให้ถูกต้องความหมาย: GET อ่านข้อมูล, POST สร้างข้อมูล, PUT อัปเดต, DELETE ลบ (Fielding & Taylor, 2002)",
+        "JSON (JavaScript Object Notation) เป็นรูปแบบข้อมูลหลักสำหรับการสื่อสารใน IoT API เนื่องจากมนุษย์อ่านได้ง่าย กระชับ และภาษาโปรแกรมมิ่งส่วนใหญ่รองรับได้ดี ใน Arduino/ESP32 ใช้ไลบรารี ArduinoJson สำหรับสร้างและแยกวิเคราะห์ JSON Payload ได้อย่างมีประสิทธิภาพโดยไม่เปลืองหน่วยความจำมาก ข้อเสียของ HTTP สำหรับ IoT คือมี Header ขนาดใหญ่ เหมาะสำหรับการส่งข้อมูลที่ไม่ต้องการความเร็วสูง (Request-driven) มากกว่าการสตรีมข้อมูลแบบ Real-time",
+        "WebSocket เป็นโปรโตคอลที่แก้ปัญหาการสื่อสารแบบ Bidirectional ของ HTTP โดยสร้างการเชื่อมต่อแบบ Persistent (Full-duplex) ผ่าน TCP เมื่อ Handshake สำเร็จแล้ว ทั้ง Server และ Client สามารถส่งข้อมูลหากันได้ตลอดเวลาโดยไม่ต้องรอ Request การใช้งานใน IoT ได้แก่ Dashboard แสดงข้อมูล Real-time ระบบแจ้งเตือน และการควบคุมอุปกรณ์แบบ Interactive ในขณะที่ Postman เป็นเครื่องมือทดสอบ REST API ที่ช่วยให้ Developer ตรวจสอบ Endpoint และ Response ได้ง่าย (Guinard & Trifa, 2016)"
+      ],
+      "key_concepts": [
+        {"term": "HTTP Methods", "definition": "GET (อ่าน), POST (สร้าง), PUT (อัปเดต), DELETE (ลบ) — การใช้ Method ให้ถูก Semantic เป็นหลักการของ RESTful API"},
+        {"term": "REST (Representational State Transfer)", "definition": "สถาปัตยกรรม API ที่ออกแบบโดย Roy Fielding ยึดหลัก Stateless, Uniform Interface และ Client-Server Separation"},
+        {"term": "JSON", "definition": "JavaScript Object Notation รูปแบบข้อมูลที่อ่านได้ง่าย ใช้คู่ key-value เป็นมาตรฐานสำหรับ IoT API Payload"},
+        {"term": "WebSocket", "definition": "โปรโตคอล Full-duplex Persistent Connection บน TCP แก้ข้อจำกัด HTTP ที่ต้องรอ Request จึงจะรับข้อมูลได้"},
+        {"term": "ArduinoJson", "definition": "ไลบรารีสำหรับสร้างและแยกวิเคราะห์ JSON บน ESP32/Arduino ออกแบบให้ใช้หน่วยความจำน้อย เหมาะกับ MCU"},
+        {"term": "Stateless", "definition": "หลักการ REST ที่ Server ไม่จำ Session State ของ Client แต่ละ Request ต้องมีข้อมูลครบพอที่จะประมวลผลได้ด้วยตัวเอง"}
+      ],
+      "references": [
+        {"type": "article", "citation": "Fielding, R.T., & Taylor, R.N. (2002). Principled Design of the Modern Web Architecture. ACM Transactions on Internet Technology, 2(2), 115–150. https://doi.org/10.1145/514183.514185", "url": "https://doi.org/10.1145/514183.514185"},
+        {"type": "book", "citation": "Guinard, D., & Trifa, V. (2016). Building the Web of Things (Ch. 3–5). Manning Publications.", "url": ""},
+        {"type": "standard", "citation": "Fielding, R. et al. (2014). Hypertext Transfer Protocol (HTTP/1.1): Message Syntax and Routing. RFC 7230. IETF.", "url": "https://tools.ietf.org/html/rfc7230"},
+        {"type": "web", "citation": "Fette, I., & Melnikov, A. (2011). The WebSocket Protocol. RFC 6455. IETF.", "url": "https://tools.ietf.org/html/rfc6455"},
+        {"type": "web", "citation": "Benoit, B. (2023). ArduinoJson Documentation. arduinojson.org.", "url": "https://arduinojson.org/v6/doc/"}
+      ]
+    },
+    {
+      "week": 5,
+      "title": "โปรโตคอลการสื่อสาร ส่วนที่ 2 — MQTT/CoAP · Lab 2",
+      "type": "lab",
+      "clos": ["CLO1", "CLO2"],
+      "overview": [
+        "MQTT (Message Queuing Telemetry Transport) เป็นโปรโตคอลการส่งข้อความแบบ Publish-Subscribe ที่ถูกพัฒนาขึ้นในปี ค.ศ. 1999 โดย Andy Stanford-Clark (IBM) และ Arlen Nipper (Arcom/Cirrus Link) สำหรับใช้งานในเครือข่ายที่มีแบนด์วิดธ์ต่ำและมีความน่าเชื่อถือสูง เช่น ท่อส่งน้ำมันในทะเลทราย MQTT ทำงานบน TCP/IP ใช้ Broker เป็นศูนย์กลาง Publisher ส่งข้อมูลไปยัง Topic ที่กำหนด Subscriber รับข้อมูลจาก Topic ที่ Subscribe ไว้ ทำให้สามารถแยก Producer และ Consumer ออกจากกันได้ (Banks & Gupta, 2014)",
+        "โครงสร้าง MQTT ประกอบด้วย Broker (เซิร์ฟเวอร์กลาง เช่น Mosquitto หรือ EMQX), Publisher (ผู้ส่ง เช่น ESP32), Subscriber (ผู้รับ เช่น Node-RED, Dashboard) และ Topic ซึ่งเป็นช่องทางการส่งข้อมูลแบบ Hierarchical เช่น lab/room1/temperature ระดับ QoS (Quality of Service) มี 3 ระดับ: QoS 0 (At most once ไม่รับประกัน), QoS 1 (At least once รับประกันอย่างน้อย 1 ครั้ง) และ QoS 2 (Exactly once รับประกันครั้งเดียว) การเลือก QoS ส่งผลต่อ Overhead และความน่าเชื่อถือ (OASIS, 2019)",
+        "CoAP (Constrained Application Protocol) เป็นโปรโตคอลอีกตัวที่ออกแบบมาสำหรับอุปกรณ์ขนาดเล็กที่มีทรัพยากรจำกัด ทำงานบน UDP (แทน TCP ของ MQTT) จึงมี Overhead น้อยกว่า เหมาะสำหรับเครือข่าย 6LoWPAN และ NB-IoT ใน Lab 2 นักศึกษาจะติดตั้ง Mosquitto Broker บน Raspberry Pi ตั้งค่า PubSubClient บน ESP32 ส่งค่าอุณหภูมิ/ความชื้นไปยัง Topic ที่กำหนด และสร้าง Subscriber บน Node-RED เพื่อรับและแสดงผลข้อมูลแบบ Real-time พร้อมทดสอบการส่งคำสั่ง LED Control ผ่าน Topic"
+      ],
+      "key_concepts": [
+        {"term": "MQTT Broker", "definition": "เซิร์ฟเวอร์กลางที่รับและกระจาย Message ให้ Subscriber ที่ Subscribe ไว้ Mosquitto คือ Broker โอเพนซอร์สที่นิยมที่สุด"},
+        {"term": "Publish-Subscribe Pattern", "definition": "รูปแบบการสื่อสารที่ Publisher และ Subscriber ไม่รู้จักกันโดยตรง ทำให้ระบบ Decoupled และขยายได้ง่าย"},
+        {"term": "MQTT Topic", "definition": "ช่องทางการส่งข้อมูลแบบ Hierarchical ใช้ / คั่น เช่น building/floor1/temp รองรับ Wildcard + และ #"},
+        {"term": "QoS (Quality of Service)", "definition": "ระดับการรับประกันการส่ง: 0=ไม่รับประกัน, 1=อย่างน้อย 1 ครั้ง, 2=ครั้งเดียวแน่นอน มี Overhead เพิ่มขึ้นตามลำดับ"},
+        {"term": "PubSubClient", "definition": "ไลบรารี MQTT สำหรับ Arduino/ESP32 พัฒนาโดย Nick O'Leary รองรับ Publish, Subscribe และ Reconnect"},
+        {"term": "CoAP", "definition": "Constrained Application Protocol โปรโตคอลคล้าย HTTP บน UDP ออกแบบสำหรับอุปกรณ์ที่มีทรัพยากรจำกัดมาก"}
+      ],
+      "references": [
+        {"type": "standard", "citation": "Banks, A., & Gupta, R. (2014). MQTT Version 3.1.1. OASIS Standard.", "url": "https://docs.oasis-open.org/mqtt/mqtt/v3.1.1/os/mqtt-v3.1.1-os.html"},
+        {"type": "standard", "citation": "OASIS. (2019). MQTT Version 5.0. OASIS Standard.", "url": "https://docs.oasis-open.org/mqtt/mqtt/v5.0/os/mqtt-v5.0-os.html"},
+        {"type": "standard", "citation": "Shelby, Z., Hartke, K., & Bormann, C. (2014). The Constrained Application Protocol (CoAP). RFC 7252. IETF.", "url": "https://tools.ietf.org/html/rfc7252"},
+        {"type": "book", "citation": "Hanes, D., Salgueiro, G., Grossetete, P., Barton, R., & Henry, J. (2017). IoT Fundamentals (Ch. 7: MQTT). Cisco Press.", "url": ""},
+        {"type": "web", "citation": "Eclipse Foundation. (2023). Mosquitto — An Open Source MQTT Broker. mosquitto.org.", "url": "https://mosquitto.org/documentation/"}
+      ]
+    },
+    {
+      "week": 6,
+      "title": "การเชื่อมต่อเครือข่าย — WiFi, BLE, Zigbee, LoRa, NB-IoT",
+      "type": "lecture",
+      "clos": ["CLO1"],
+      "overview": [
+        "เทคโนโลยีการสื่อสารไร้สายสำหรับ IoT มีความหลากหลายสูง การเลือกใช้เทคโนโลยีที่เหมาะสมขึ้นอยู่กับ 4 ปัจจัยหลัก ได้แก่ (1) ระยะทางการสื่อสาร (2) อัตราการส่งข้อมูล (Data Rate) (3) การใช้พลังงาน และ (4) ต้นทุน WiFi (IEEE 802.11) เป็นเทคโนโลยีที่คุ้นเคยที่สุด รองรับ Data Rate สูง (802.11n: 300 Mbps, 802.11ac: 1.3 Gbps) เหมาะสำหรับอุปกรณ์ที่ไม่มีข้อจำกัดด้านพลังงาน เช่น Smart TV หรืออุปกรณ์ที่เสียบปลั๊กไฟตลอดเวลา ระยะทางประมาณ 30–100 เมตร (IEEE, 2020)",
+        "BLE (Bluetooth Low Energy) หรือ Bluetooth 4.0+ ออกแบบมาเพื่อการใช้พลังงานต่ำ ใช้ Battery ก้อนเล็กได้นานเป็นปี เหมาะสำหรับ Wearable, Sensor Node และ Asset Tracking Data Rate 125 Kbps–2 Mbps ระยะทาง 10–100 เมตร Zigbee (IEEE 802.15.4) เป็น Mesh Network Protocol ที่ Node สามารถส่งต่อข้อมูลให้กันได้ ขยายพื้นที่ครอบคลุมโดยไม่ต้องเพิ่ม Access Point เหมาะสำหรับระบบ Smart Home และ Building Automation (Hanes et al., 2017)",
+        "LoRa (Long Range) และ LoRaWAN เป็นเทคโนโลยีที่ออกแบบสำหรับการส่งข้อมูลขนาดเล็กในระยะไกล (2–15 กิโลเมตรในพื้นที่โล่ง) ด้วยพลังงานต่ำมาก เหมาะสำหรับ Smart Agriculture, Environmental Monitoring และ Smart City Sensor Network แต่มี Data Rate ต่ำมาก (250 bps – 50 Kbps) NB-IoT (Narrowband IoT) และ LTE-M ใช้โครงสร้างพื้นฐานเครือข่าย 4G/5G ที่มีอยู่ รองรับการ Roaming และมีความน่าเชื่อถือสูงในระดับ Carrier Grade LoRa Alliance จัดทำ LoRaWAN Specification เป็นมาตรฐานสำหรับ LPWAN (LoRa Alliance, 2020)"
+      ],
+      "key_concepts": [
+        {"term": "LPWAN", "definition": "Low Power Wide Area Network กลุ่มเทคโนโลยีไร้สายที่ส่งข้อมูลระยะไกลด้วยพลังงานต่ำ ได้แก่ LoRa, Sigfox, NB-IoT"},
+        {"term": "IEEE 802.15.4", "definition": "มาตรฐานชั้น Physical และ MAC สำหรับ Wireless PAN เป็นพื้นฐานของ Zigbee, Thread และ 6LoWPAN"},
+        {"term": "Mesh Topology", "definition": "รูปแบบเครือข่ายที่แต่ละ Node สามารถสื่อสารหลายเส้นทาง ทำให้ระบบทนทานต่อความล้มเหลวของ Node เดี่ยว"},
+        {"term": "LoRaWAN", "definition": "โปรโตคอลชั้น MAC สำหรับ LoRa Network กำหนดโดย LoRa Alliance ควบคุมการเข้าถึงช่องสัญญาณ รองรับอุปกรณ์นับล้านตัว"},
+        {"term": "NB-IoT", "definition": "Narrowband IoT มาตรฐาน 3GPP สำหรับ IoT บนเครือข่าย 4G/5G รองรับ Deep Coverage และ Battery life 10+ ปี"},
+        {"term": "Duty Cycle", "definition": "สัดส่วนเวลาที่อุปกรณ์ส่งสัญญาณต่อเวลาทั้งหมด กฎหมายหลายประเทศจำกัด Duty Cycle ของ LoRa ที่ 1% เพื่อแบ่งปัน Spectrum"}
+      ],
+      "references": [
+        {"type": "book", "citation": "Hanes, D., Salgueiro, G., Grossetete, P., Barton, R., & Henry, J. (2017). IoT Fundamentals (Ch. 4–6: Wireless Technologies). Cisco Press.", "url": ""},
+        {"type": "standard", "citation": "IEEE 802.11-2020. (2020). IEEE Standard for Information Technology: Wireless LAN Medium Access Control and Physical Layer Specifications. IEEE.", "url": "https://standards.ieee.org/ieee/802.11/7028/"},
+        {"type": "standard", "citation": "LoRa Alliance. (2020). LoRaWAN Specification v1.0.4. LoRa Alliance.", "url": "https://lora-alliance.org/resource_hub/lorawantm-specification-v1-0-4/"},
+        {"type": "article", "citation": "Mekki, K., Bajic, E., Chaxel, F., & Meyer, F. (2019). A comparative study of LPWAN technologies for large-scale IoT deployment. ICT Express, 5(1), 1–7. https://doi.org/10.1016/j.icte.2017.12.005", "url": "https://doi.org/10.1016/j.icte.2017.12.005"},
+        {"type": "standard", "citation": "IEEE 802.15.4-2020. (2020). IEEE Standard for Low-Rate Wireless Networks. IEEE.", "url": "https://standards.ieee.org/ieee/802.15.4/7029/"}
+      ]
+    },
+    {
+      "week": 7,
+      "title": "Edge Computing และ Node-RED · Lab 3",
+      "type": "lab",
+      "clos": ["CLO2"],
+      "overview": [
+        "Edge Computing หมายถึงการประมวลผลข้อมูลที่ขอบเครือข่าย (ใกล้แหล่งข้อมูล) แทนที่จะส่งทั้งหมดไปประมวลผลบน Cloud การคำนวณที่ขอบเครือข่ายช่วยลด Latency ลดปริมาณข้อมูลที่ต้องส่ง (Bandwidth) รักษาความเป็นส่วนตัว และทำงานได้แม้เมื่อการเชื่อมต่ออินเทอร์เน็ตขาด Shi et al. (2016) นิยาม Edge Computing ว่าเป็น 'Open platforms that locate computing, storage, and networking between data sources and cloud data centers' Fog Computing เป็นแนวคิดที่คล้ายกันแต่มีขอบเขตกว้างกว่า โดยครอบคลุมทุกระดับระหว่าง Device และ Cloud",
+        "Node-RED เป็นเครื่องมือ Flow-based Programming แบบ Visual สำหรับเชื่อมต่อ IoT Device, API และ Service พัฒนาโดย IBM JS Foundation (ปัจจุบันบริหารโดย OpenJS Foundation) ทำงานบน Node.js รองรับการติดตั้งบน Raspberry Pi, Linux Server และ Docker สำหรับ Edge Computing Nodes ใน Node-RED แสดงเป็น Function Blocks ที่เชื่อมต่อกันด้วยสาย (Wire) ประเภท Node หลัก ได้แก่ Input Nodes (mqtt in, http in, inject), Processing Nodes (function, switch, change) และ Output Nodes (mqtt out, http request, debug)",
+        "ใน Lab 3 นักศึกษาจะนำ Raspberry Pi 4 มาทำหน้าที่เป็น Edge Node ประกอบด้วย Mosquitto MQTT Broker และ Node-RED รัน Flow ที่รับข้อมูลจาก ESP32 ผ่าน MQTT แล้ว Node-RED ตรวจสอบ Threshold โดยใช้ function node เขียน JavaScript เพื่อตัดสินใจว่าจะส่งคำสั่งควบคุมกลับไปยัง ESP32 ทันที (Edge Decision) โดยไม่ต้องรอ Cloud และแสดงผลใน Node-RED Dashboard ด้วย ui_gauge และ ui_chart แบบ Real-time รูปแบบนี้แสดงให้เห็น Edge Intelligence ที่ช่วยลด Response Time จาก 100ms–1s (Cloud round-trip) เหลือ <10ms"
+      ],
+      "key_concepts": [
+        {"term": "Edge Computing", "definition": "การประมวลผลข้อมูลใกล้แหล่งที่มา (ขอบเครือข่าย) เพื่อลด Latency ลด Bandwidth ใช้งาน และเพิ่มความทนทานต่อการขาดอินเทอร์เน็ต"},
+        {"term": "Fog Computing", "definition": "แนวคิดที่ขยาย Cloud ลงมายังระดับ Edge และ Device ครอบคลุม Hierarchy หลายระดับ นิยามโดย OpenFog Consortium (ปัจจุบันคือ IEEE Fog)"},
+        {"term": "Node-RED", "definition": "เครื่องมือ Flow-based Programming แบบ Visual สำหรับ IoT พัฒนาบน Node.js รองรับ Node หลายร้อยประเภทผ่าน npm"},
+        {"term": "Flow-based Programming", "definition": "กระบวนทัศน์การเขียนโปรแกรมที่แสดง Logic เป็น Network ของ Process ที่รับส่งข้อมูลผ่าน Connection"},
+        {"term": "Edge Intelligence", "definition": "ความสามารถในการตัดสินใจและตอบสนองที่ Edge โดยไม่ต้องรอ Cloud เหมาะสำหรับการควบคุมที่ต้องการ Low Latency"},
+        {"term": "Node-RED Dashboard", "definition": "ส่วนเสริม (node-red-dashboard) สำหรับสร้าง Web UI แบบ Real-time แสดงกราฟ มาตรวัด และปุ่มควบคุม"}
+      ],
+      "references": [
+        {"type": "article", "citation": "Shi, W., Cao, J., Zhang, Q., Li, Y., & Xu, L. (2016). Edge computing: Vision and challenges. IEEE Internet of Things Journal, 3(5), 637–646. https://doi.org/10.1109/JIOT.2016.2579198", "url": "https://doi.org/10.1109/JIOT.2016.2579198"},
+        {"type": "report", "citation": "OpenFog Consortium. (2017). OpenFog Reference Architecture for Fog Computing. IEEE Std 1934-2018.", "url": "https://ieeexplore.ieee.org/document/8423800"},
+        {"type": "web", "citation": "OpenJS Foundation. (2023). Node-RED Documentation. nodered.org.", "url": "https://nodered.org/docs/"},
+        {"type": "article", "citation": "Dautov, R., Porvatov, S., Distefano, S., Bruneo, D., Longo, F., Merlino, G., & Puliafito, A. (2018). Metropolitan fog infrastructure: State of the art and research challenges. Journal of Network and Computer Applications, 120, 52–67.", "url": "https://doi.org/10.1016/j.jnca.2018.07.010"},
+        {"type": "book", "citation": "Buyya, R., & Dastjerdi, A.V. (Eds.). (2016). Internet of Things: Principles and Paradigms (Ch. 8: Fog Computing). Morgan Kaufmann.", "url": ""}
+      ]
+    },
+    {
+      "week": 8,
+      "title": "สอบกลางภาค",
+      "type": "exam",
+      "clos": ["CLO1"],
+      "overview": [
+        "การสอบกลางภาคครอบคลุมเนื้อหาสัปดาห์ที่ 1–7 ได้แก่ สถาปัตยกรรม IoT, ฮาร์ดแวร์ ESP32/Raspberry Pi, โปรโตคอล HTTP/MQTT และเทคโนโลยีเครือข่ายไร้สาย ขอบเขตประกอบด้วย ทฤษฎีที่บรรยาย ทักษะปฏิบัติจาก Lab 1–2 และการวิเคราะห์โจทย์ปัญหาเชิงระบบ นักศึกษาควรทบทวน Lecture Notes, Source Code ใน Lab และเอกสารอ้างอิงประจำสัปดาห์ 1–7",
+        "ขอบเขตที่ควรเตรียมตัว: (1) เปรียบเทียบสถาปัตยกรรม IoT 3 ชั้น/5 ชั้น (2) คุณสมบัติและการใช้งาน ESP32 vs Raspberry Pi (3) โปรโตคอล HTTP vs MQTT เปรียบเทียบ Overhead, Use case (4) QoS ระดับต่าง ๆ ของ MQTT (5) เทคโนโลยีไร้สาย WiFi, BLE, Zigbee, LoRa, NB-IoT เปรียบเทียบ Range, Data Rate, Power (6) Edge Computing คืออะไร ต่างจาก Cloud อย่างไร"
+      ],
+      "key_concepts": [],
+      "references": [
+        {"type": "web", "citation": "ทบทวนเนื้อหาสัปดาห์ที่ 1–7 รวมถึง Lecture Notes, Lab 1–2 Source Code และแหล่งอ้างอิงประจำสัปดาห์", "url": ""}
+      ]
+    },
+    {
+      "week": 9,
+      "title": "Cloud IoT Platforms — AWS IoT, Firebase, Azure IoT",
+      "type": "lecture",
+      "clos": ["CLO1", "CLO2"],
+      "overview": [
+        "Cloud IoT Platform คือบริการคลาวด์ที่ช่วยจัดการ Lifecycle ของอุปกรณ์ IoT ตั้งแต่การลงทะเบียน (Provisioning) ไปจนถึงการรับข้อมูล จัดเก็บ วิเคราะห์ และสั่งการ (Command) กลับไปยังอุปกรณ์ AWS IoT Core เป็น Managed MQTT Broker ของ Amazon Web Services รองรับอุปกรณ์นับล้านพร้อมกัน มี Device Shadow สำหรับจัดการ State ของอุปกรณ์ที่ออฟไลน์ Rules Engine สำหรับกรองและกำหนดเส้นทางข้อมูล และรองรับการเชื่อมต่อด้วย X.509 Certificate Authentication (Amazon Web Services, 2023)",
+        "Google Firebase Realtime Database เป็น NoSQL Cloud Database แบบ JSON-tree ที่ Sync ข้อมูลระหว่าง Client กับ Server แบบ Real-time ผ่าน WebSocket นักศึกษาจะใช้ไลบรารี Firebase ESP Client (พัฒนาโดย Mobizt) เพื่อเชื่อมต่อ ESP32 กับ Firebase RTDB โดยใช้ RTDB.setFloat() และ RTDB.getFloat() ในการ Write/Read ค่า Firebase มี Authentication รองรับหลายวิธี รวมถึง Email/Password และ Anonymous auth ที่เหมาะสำหรับ IoT Prototype",
+        "Microsoft Azure IoT Hub เป็น PaaS Service สำหรับ IoT ระดับ Enterprise รองรับโปรโตคอล MQTT, AMQP และ HTTPS มี Device Provisioning Service (DPS) สำหรับ Auto-provisioning, Stream Analytics สำหรับประมวลผล Streaming Data และเชื่อมต่อกับ Azure Machine Learning ได้โดยตรง การเปรียบเทียบ: Firebase เหมาะกับ Prototype และ Startup ที่ต้องการ Time-to-market เร็ว AWS IoT Core เหมาะกับ Production System ที่ต้องการ Scalability และ Azure IoT Hub เหมาะกับองค์กรที่ใช้ Microsoft Ecosystem (Microsoft, 2023)"
+      ],
+      "key_concepts": [
+        {"term": "AWS IoT Core", "definition": "Managed Cloud Service สำหรับ IoT ของ Amazon รองรับ MQTT/HTTPS, Device Shadow, Rules Engine และ X.509 Authentication"},
+        {"term": "Device Shadow", "definition": "JSON Document ที่เก็บ State ล่าสุดของอุปกรณ์ IoT บน Cloud ทำให้ App รู้สถานะอุปกรณ์แม้เมื่ออุปกรณ์ออฟไลน์"},
+        {"term": "Firebase Realtime Database", "definition": "NoSQL Database ที่ Sync แบบ Real-time เก็บข้อมูลเป็น JSON Tree รองรับการอ่าน-เขียนจาก ESP32 โดยตรง"},
+        {"term": "RTDB (Realtime Database)", "definition": "ย่อมาจาก Realtime Database ใน Firebase บริการฐานข้อมูลที่ส่งข้อมูลอัปเดตให้ Client ทันทีโดยไม่ต้อง Polling"},
+        {"term": "X.509 Certificate", "definition": "มาตรฐาน PKI Certificate ใช้ยืนยันตัวตนอุปกรณ์ IoT บน AWS/Azure ให้ความปลอดภัยสูงกว่า Username/Password"},
+        {"term": "Rules Engine", "definition": "ส่วนประกอบของ AWS IoT Core ที่กรอง กำหนดเส้นทาง และแปลงข้อความ MQTT ส่งต่อไปยัง Service อื่น เช่น S3, Lambda, DynamoDB"}
+      ],
+      "references": [
+        {"type": "web", "citation": "Amazon Web Services. (2023). AWS IoT Core Developer Guide. AWS Documentation.", "url": "https://docs.aws.amazon.com/iot/latest/developerguide/what-is-aws-iot.html"},
+        {"type": "web", "citation": "Google. (2023). Firebase Realtime Database Documentation. Firebase.", "url": "https://firebase.google.com/docs/database"},
+        {"type": "web", "citation": "Microsoft. (2023). Azure IoT Hub Documentation. Microsoft Learn.", "url": "https://learn.microsoft.com/en-us/azure/iot-hub/"},
+        {"type": "web", "citation": "Mobizt. (2023). Firebase ESP Client Library Documentation. GitHub.", "url": "https://github.com/mobizt/Firebase-ESP-Client"},
+        {"type": "book", "citation": "Buyya, R., & Dastjerdi, A.V. (Eds.). (2016). Internet of Things: Principles and Paradigms (Ch. 10–12: Cloud Platforms). Morgan Kaufmann.", "url": ""}
+      ]
+    },
+    {
+      "week": 10,
+      "title": "Cloud & Data Pipeline — Lab 4",
+      "type": "lab",
+      "clos": ["CLO2"],
+      "overview": [
+        "Data Pipeline ในระบบ IoT หมายถึงเส้นทางการไหลของข้อมูลตั้งแต่ต้นทาง (ESP32) ผ่านการส่ง (MQTT) ไปยังการจัดเก็บ (Firebase RTDB) และการแสดงผล (Grafana/Node-RED Dashboard) หรือการแจ้งเตือน (LINE Notify) ใน Lab 4 นักศึกษาจะสร้าง Pipeline ครบวงจร: ESP32 อ่านเซนเซอร์ → ส่งผ่าน MQTT → Node-RED รับและ Forward ไปยัง Firebase → Grafana ดึงข้อมูลจาก Firebase แสดงผล และ LINE Notify ส่งการแจ้งเตือนเมื่อค่าเกิน Threshold",
+        "LINE Notify เป็น Service ของ LINE Corporation ที่ส่ง Notification ไปยัง LINE Chat ผ่าน REST API ทำได้ง่ายโดยใช้ HTTP POST ไปที่ https://notify-api.line.me/api/notify พร้อม Authorization Header และ message Parameter สำหรับ ESP32 ใช้ HTTPClient Library ส่ง HTTPS POST ไปยัง LINE Notify API โดยตรง ข้อควรระวัง: ใช้ alertSent Flag เพื่อป้องกัน Spam Alert เมื่อค่าเซนเซอร์ยังคงเกิน Threshold ตลอดเวลา",
+        "Grafana เป็น Open-source Analytics และ Visualization Platform ที่รองรับ Data Source หลายประเภท รวมถึง Firebase ผ่าน Plugin, InfluxDB, Prometheus และ PostgreSQL การสร้าง Dashboard ใน Grafana ประกอบด้วยการสร้าง Panel ประเภทต่าง ๆ เช่น Time Series Graph, Gauge, Stat, Table พร้อมกำหนด Query และ Threshold สี InfluxDB เป็น Time-series Database ที่เหมาะสำหรับข้อมูล IoT ที่มี Timestamp รองรับการ Query ด้วย Flux Language และรองรับ Data Retention Policy สำหรับจัดการพื้นที่จัดเก็บอัตโนมัติ (Grafana Labs, 2023)"
+      ],
+      "key_concepts": [
+        {"term": "Data Pipeline", "definition": "ชุดขั้นตอนการประมวลผลข้อมูลตั้งแต่แหล่งกำเนิดไปยังปลายทาง (Ingest → Process → Store → Visualize → Alert)"},
+        {"term": "LINE Notify", "definition": "บริการ REST API ของ LINE ส่ง Notification ไปยัง LINE Chat ได้ฟรี เหมาะสำหรับ IoT Alert System ที่ง่ายและรวดเร็ว"},
+        {"term": "Grafana", "definition": "แพลตฟอร์ม Open-source สำหรับสร้าง Dashboard แสดงข้อมูล IoT รองรับ Data Source หลากหลาย มี Alerting Rule"},
+        {"term": "InfluxDB", "definition": "Time-series Database ออกแบบสำหรับข้อมูลที่มี Timestamp เช่น ค่าเซนเซอร์ มี Performance สูงกว่า Relational DB สำหรับ Time-series Data"},
+        {"term": "Time-series Data", "definition": "ข้อมูลที่มี Timestamp เป็น Primary Key เช่น ค่าอุณหภูมิทุก 5 วินาที เหมาะกับ InfluxDB มากกว่า MySQL"},
+        {"term": "Alert Flag", "definition": "ตัวแปร Boolean ที่ใช้ป้องกันการส่ง Alert ซ้ำ เช่น alertSent = true หลังส่งแล้ว Reset เมื่อค่ากลับสู่ปกติ"}
+      ],
+      "references": [
+        {"type": "web", "citation": "LINE Corporation. (2023). LINE Notify API Documentation. notify.line.me.", "url": "https://notify-bot.line.me/doc/en/"},
+        {"type": "web", "citation": "Grafana Labs. (2023). Grafana Documentation. grafana.com.", "url": "https://grafana.com/docs/"},
+        {"type": "web", "citation": "InfluxData. (2023). InfluxDB Documentation. docs.influxdata.com.", "url": "https://docs.influxdata.com/influxdb/v2/"},
+        {"type": "web", "citation": "Google. (2023). Firebase Realtime Database: Read and Write Data. Firebase Documentation.", "url": "https://firebase.google.com/docs/database/web/read-and-write"},
+        {"type": "book", "citation": "Minteer, A. (2017). Analytics for the Internet of Things (IoT) (Ch. 4–5: Data Pipeline). Packt Publishing.", "url": ""}
+      ]
+    },
+    {
+      "week": 11,
+      "title": "การวิเคราะห์ข้อมูล IoT และ TinyML เบื้องต้น",
+      "type": "lecture",
+      "clos": ["CLO2"],
+      "overview": [
+        "ข้อมูล IoT มีลักษณะพิเศษคือเป็น Time-series ที่มีความถี่สูง มี Noise จากเซนเซอร์ และอาจมีค่า Missing Value เมื่ออุปกรณ์ออฟไลน์ กระบวนการวิเคราะห์ข้อมูล IoT เริ่มจาก Data Cleaning (กรอง Outlier, ทดแทน Missing Value), Feature Engineering (สร้าง Feature จาก Time-series เช่น Moving Average, Min, Max, Std Dev ในช่วงเวลา) ไปจนถึง Pattern Recognition และ Anomaly Detection การวิเคราะห์ทางสถิติพื้นฐาน เช่น Descriptive Statistics, Trend Analysis และ Correlation Analysis ช่วยให้เข้าใจพฤติกรรมของระบบก่อนนำ ML ไปใช้ (Tsai et al., 2014)",
+        "Anomaly Detection หรือการตรวจจับความผิดปกติเป็นการประยุกต์ใช้ ML ที่สำคัญที่สุดใน IoT ใช้สำหรับ Predictive Maintenance (ตรวจพบความเสื่อมของเครื่องจักรก่อนเสีย), Intrusion Detection (ตรวจจับการโจมตี) และ Quality Control วิธีพื้นฐาน ได้แก่ Statistical Threshold (Simple แต่ต้องกำหนด Threshold เอง), Isolation Forest, Autoencoder และ LSTM-based Anomaly Detection วิธีที่ซับซ้อนขึ้นต้องการข้อมูล Training มากและ Computing Power สูง (Minteer, 2017)",
+        "TinyML คือการนำ Machine Learning ไปรันบนอุปกรณ์ขนาดเล็กที่มีทรัพยากรจำกัด เช่น Microcontroller ที่มี RAM น้อยกว่า 1 MB เครื่องมือหลัก ได้แก่ TensorFlow Lite Micro (Google) และ Edge Impulse Platform ที่ช่วย Train, Optimize และ Deploy โมเดล ML ลงบน ESP32 หรือ Arduino ได้โดยตรง ตัวอย่างการใช้งาน เช่น Wake Word Detection, Gesture Recognition บน IMU Sensor และ Anomaly Detection สำหรับ Vibration Sensor ในโรงงาน ขั้นตอน Pipeline ของ TinyML คือ Collect Data → Train Model → Convert to TFLite → Deploy"
+      ],
+      "key_concepts": [
+        {"term": "Time-series Analysis", "definition": "การวิเคราะห์ข้อมูลที่มีมิติเวลา ได้แก่ Trend, Seasonality, Decomposition, Autocorrelation เหมาะกับข้อมูลเซนเซอร์"},
+        {"term": "Anomaly Detection", "definition": "การตรวจจับข้อมูลที่ผิดปกติออกจากรูปแบบที่คาดหวัง ใช้ใน Predictive Maintenance และ Intrusion Detection"},
+        {"term": "Moving Average", "definition": "เทคนิค Signal Processing ที่ลด Noise โดยเฉลี่ยค่าในช่วงเวลา Sliding Window เหมาะสำหรับ Sensor Data Smoothing"},
+        {"term": "TinyML", "definition": "การ Deploy Machine Learning Model บน Microcontroller ที่มี RAM < 1 MB ช่วยให้ Inference เกิดที่ Edge โดยไม่ต้อง Cloud"},
+        {"term": "TensorFlow Lite Micro", "definition": "ไลบรารี TensorFlow สำหรับ Microcontroller พัฒนาโดย Google รองรับ ESP32, Arduino และ Cortex-M4 ขนาดเล็กกว่า 1 KB"},
+        {"term": "Edge Impulse", "definition": "แพลตฟอร์ม End-to-end สำหรับพัฒนา TinyML ตั้งแต่ Data Collection ไปจนถึง Deployment บน MCU โดยไม่ต้องเขียน ML Code เอง"}
+      ],
+      "references": [
+        {"type": "article", "citation": "Tsai, C.W., Lai, C.F., Chiang, M.C., & Yang, L.T. (2014). Data mining for Internet of Things: A survey. IEEE Communications Surveys & Tutorials, 16(1), 77–97. https://doi.org/10.1109/SURV.2013.103013.00206", "url": "https://doi.org/10.1109/SURV.2013.103013.00206"},
+        {"type": "book", "citation": "Minteer, A. (2017). Analytics for the Internet of Things (IoT) (Ch. 6–8: ML for IoT). Packt Publishing.", "url": ""},
+        {"type": "article", "citation": "Warden, P., & Situnayake, D. (2019). TinyML: Machine Learning with TensorFlow Lite on Arduino and Ultra-Low-Power Microcontrollers. O'Reilly Media.", "url": ""},
+        {"type": "web", "citation": "Edge Impulse. (2023). Edge Impulse Documentation. docs.edgeimpulse.com.", "url": "https://docs.edgeimpulse.com/docs"},
+        {"type": "web", "citation": "Google. (2023). TensorFlow Lite for Microcontrollers. tensorflow.org.", "url": "https://www.tensorflow.org/lite/microcontrollers"}
+      ]
+    },
+    {
+      "week": 12,
+      "title": "ความมั่นคงปลอดภัย IoT · Lab 5",
+      "type": "lab",
+      "clos": ["CLO1", "CLO4"],
+      "overview": [
+        "ความมั่นคงปลอดภัยของระบบ IoT เป็นประเด็นที่สำคัญมากขึ้นเรื่อย ๆ เนื่องจากอุปกรณ์ IoT มักมีข้อจำกัดด้าน Computing Power ทำให้การใช้ Algorithm การเข้ารหัสมาตรฐานบางตัวไม่เป็นไปได้ ช่องโหว่ที่พบบ่อยของระบบ IoT ได้รับการสรุปโดย OWASP IoT Project เป็น OWASP IoT Top 10 ประกอบด้วย: I1 – Weak Passwords, I2 – Insecure Network Services, I3 – Insecure Ecosystem Interfaces, I4 – Lack of Secure Update Mechanism, I5 – Use of Insecure/Outdated Components, I6 – Insufficient Privacy Protection, I7 – Insecure Data Transfer and Storage, I8 – Lack of Device Management, I9 – Insecure Default Settings, I10 – Lack of Physical Hardening (OWASP, 2018)",
+        "TLS (Transport Layer Security) เป็นโปรโตคอลเข้ารหัสที่ใช้รักษาความปลอดภัยของการสื่อสารบนเครือข่าย TLS แทนที่ SSL ที่ล้าสมัย (SSL 2.0, 3.0 มีช่องโหว่ร้ายแรง) ปัจจุบันควรใช้ TLS 1.2 หรือ TLS 1.3 เท่านั้น MQTT over TLS ทำงานบน Port 8883 (แทน 1883 ที่ไม่เข้ารหัส) ใช้ X.509 Certificate ยืนยันตัวตน Broker และ Client กระบวนการสร้าง Certificate ใช้ OpenSSL: สร้าง CA Certificate, Server Certificate และ Client Certificate สำหรับ ESP32 ใช้ WiFiClientSecure ร่วมกับ PubSubClient เพื่อเชื่อมต่อ MQTT over TLS (Sicari et al., 2015)",
+        "นอกจาก TLS การรักษาความปลอดภัย IoT ยังครอบคลุม Authentication (ยืนยันตัวตนด้วย Username/Password, API Key หรือ Certificate), Authorization (กำหนดสิทธิ์การเข้าถึง Topic แต่ละ Topic ด้วย ACL ใน Mosquitto), Firmware Update Security (OTA Update ต้องมี Digital Signature) และ Physical Security (ป้องกันการเข้าถึงทางกายภาพเพื่อดึง Firmware) CIA Triad: Confidentiality (การเข้ารหัส), Integrity (Checksum/Hash), Availability (การออกแบบระบบสำรอง) เป็นกรอบการคิดหลักของ Information Security ที่ประยุกต์ใช้กับ IoT ได้โดยตรง"
+      ],
+      "key_concepts": [
+        {"term": "OWASP IoT Top 10", "definition": "รายการช่องโหว่ด้านความปลอดภัย IoT ที่พบบ่อยที่สุด จัดทำโดย Open Web Application Security Project เป็นแนวทางประเมินความเสี่ยง"},
+        {"term": "TLS (Transport Layer Security)", "definition": "โปรโตคอลเข้ารหัสการสื่อสารบนเครือข่าย แทนที่ SSL รองรับ Certificate-based Authentication ระหว่าง Client และ Server"},
+        {"term": "X.509 Certificate", "definition": "มาตรฐาน PKI Certificate ใช้ยืนยันตัวตนอุปกรณ์ ประกอบด้วย Public Key, Subject, Validity Period และ CA Signature"},
+        {"term": "CIA Triad", "definition": "หลักความมั่นคงปลอดภัยสามด้าน: Confidentiality (ความลับ), Integrity (ความถูกต้อง), Availability (ความพร้อมใช้งาน)"},
+        {"term": "ACL (Access Control List)", "definition": "รายการกำหนดสิทธิ์การเข้าถึง Topic ใน MQTT Broker ระบุว่า User ใด Subscribe/Publish Topic ใดได้บ้าง"},
+        {"term": "OpenSSL", "definition": "ชุดเครื่องมือ Command-line สำหรับสร้างและจัดการ Certificate, Key Pair และการทดสอบ TLS Connection"}
+      ],
+      "references": [
+        {"type": "article", "citation": "Sicari, S., Rizzardi, A., Grieco, L.A., & Coen-Porisini, A. (2015). Security, privacy and trust in Internet of Things: The road ahead. Computer Networks, 76, 146–164. https://doi.org/10.1016/j.comnet.2014.11.008", "url": "https://doi.org/10.1016/j.comnet.2014.11.008"},
+        {"type": "web", "citation": "OWASP Foundation. (2018). OWASP Internet of Things Project. OWASP.", "url": "https://owasp.org/www-project-internet-of-things/"},
+        {"type": "article", "citation": "Mosenia, A., & Jha, N.K. (2017). A comprehensive study of security of internet-of-things. IEEE Transactions on Emerging Topics in Computing, 5(4), 586–602. https://doi.org/10.1109/TETC.2016.2606384", "url": "https://doi.org/10.1109/TETC.2016.2606384"},
+        {"type": "standard", "citation": "Rescorla, E. (2018). The Transport Layer Security (TLS) Protocol Version 1.3. RFC 8446. IETF.", "url": "https://tools.ietf.org/html/rfc8446"},
+        {"type": "web", "citation": "OpenSSL Project. (2023). OpenSSL Documentation. openssl.org.", "url": "https://www.openssl.org/docs/"}
+      ]
+    },
+    {
+      "week": 13,
+      "title": "แอปพลิเคชัน IoT — Smart Home, Smart City, IIoT, เกษตรกรรม",
+      "type": "lecture",
+      "clos": ["CLO1"],
+      "overview": [
+        "การประยุกต์ใช้ IoT ในชีวิตจริงมีความหลากหลายและครอบคลุมหลายภาคส่วน Smart Home คือการนำ IoT มาเพิ่มความสะดวกสบาย ประหยัดพลังงาน และความปลอดภัยภายในบ้าน ตัวอย่าง เช่น Amazon Echo (Alexa), Google Nest Thermostat, Philips Hue Smart Lighting ระบบ Smart Home มาตรฐานใหม่ Matter (พัฒนาร่วมกันโดย Apple, Google, Amazon, Samsung) ใช้ IP-based Communication บน Thread Network เพื่อให้อุปกรณ์จากต่างแบรนด์ทำงานร่วมกันได้ Smart City ใช้ IoT บริหารจัดการโครงสร้างพื้นฐานเมือง เช่น Smart Traffic Light, Smart Waste Management, Smart Street Lighting และ Smart Water Management (Zanella et al., 2014)",
+        "Industrial IoT (IIoT) หรือ Industry 4.0 คือการนำ IoT ไปใช้ในโรงงานอุตสาหกรรมเพื่อเพิ่มประสิทธิภาพการผลิต ลดต้นทุนและ Downtime ผ่าน Predictive Maintenance ตรวจสอบคุณภาพ Real-time และ Digital Twin (แบบจำลองดิจิทัลของเครื่องจักรหรือโรงงาน) เทคโนโลยีสำคัญของ IIoT ได้แก่ OPC-UA (Open Platform Communications Unified Architecture) สำหรับสื่อสารระหว่าง PLC กับ Cloud Platform และ TSN (Time-Sensitive Networking) สำหรับควบคุมแบบ Real-time บน Ethernet",
+        "IoT ในภาคเกษตรกรรม (Agricultural IoT / Smart Farming) ช่วยเพิ่มผลผลิตและลดการใช้ทรัพยากร ตัวอย่างการประยุกต์ใช้ เช่น การวัดความชื้นดิน (Soil Moisture Sensor) เพื่อควบคุมระบบชลประทานอัตโนมัติ การใช้ Drone ติด IoT Sensor ถ่ายภาพ Multispectral เพื่อวิเคราะห์สุขภาพพืช การตรวจสอบสภาพอากาศในโรงเรือน (Greenhouse) Gubbi et al. (2013) ชี้ว่า IoT ในภาคเกษตรสามารถลดการใช้น้ำได้ถึง 30–50% และเพิ่มผลผลิตได้ 20–30% สำหรับประเทศไทย กระทรวงเกษตรและสหกรณ์ส่งเสริมการใช้ Smart Farm โดยใช้เทคโนโลยี IoT ร่วมกับ Big Data Analytics"
+      ],
+      "key_concepts": [
+        {"term": "Smart Home", "definition": "ระบบบ้านอัจฉริยะที่ใช้ IoT Device เชื่อมต่อกันผ่าน Protocol เช่น Zigbee, Z-Wave, WiFi, Matter ควบคุมผ่าน App หรือ Voice Assistant"},
+        {"term": "Industrial IoT (IIoT)", "definition": "การประยุกต์ IoT ในโรงงานอุตสาหกรรม เน้น Reliability, Real-time Control, Predictive Maintenance และ Digital Twin"},
+        {"term": "Digital Twin", "definition": "แบบจำลองดิจิทัลแบบ Real-time ของวัตถุหรือระบบทางกายภาพ ใช้ Simulate, Monitor และ Optimize โดยไม่กระทบระบบจริง"},
+        {"term": "Smart City", "definition": "เมืองที่ใช้ ICT และ IoT บริหารจัดการโครงสร้างพื้นฐานอย่างมีประสิทธิภาพ เช่น การจราจร ไฟฟ้า น้ำประปา"},
+        {"term": "OPC-UA", "definition": "Open Platform Communications Unified Architecture มาตรฐานสื่อสารระหว่าง Industrial Device, SCADA และ Cloud Platform ใน Industry 4.0"},
+        {"term": "Precision Agriculture", "definition": "เกษตรกรรมแม่นยำ ใช้ IoT Sensor, GIS และ Big Data วิเคราะห์และตัดสินใจระดับแปลงย่อย ลดการใช้ปุ๋ย/ยา/น้ำ"}
+      ],
+      "references": [
+        {"type": "article", "citation": "Gubbi, J., Buyya, R., Marusic, S., & Palaniswami, M. (2013). Internet of Things (IoT): A vision, architectural elements, and future directions. Future Generation Computer Systems, 29(7), 1645–1660. https://doi.org/10.1016/j.future.2013.01.010", "url": "https://doi.org/10.1016/j.future.2013.01.010"},
+        {"type": "article", "citation": "Zanella, A., Bui, N., Castellani, A., Vangelista, L., & Zorzi, M. (2014). Internet of Things for Smart Cities. IEEE Internet of Things Journal, 1(1), 22–32. https://doi.org/10.1109/JIOT.2014.2306328", "url": "https://doi.org/10.1109/JIOT.2014.2306328"},
+        {"type": "article", "citation": "Sundmaeker, H., Guillemin, P., Friess, P., & Woelfflé, S. (2010). Vision and Challenges for Realising the Internet of Things. European Commission, CERP-IoT. https://doi.org/10.2759/26127", "url": "https://doi.org/10.2759/26127"},
+        {"type": "book", "citation": "Buyya, R., & Dastjerdi, A.V. (Eds.). (2016). Internet of Things: Principles and Paradigms (Ch. 14–16: Applications). Morgan Kaufmann.", "url": ""},
+        {"type": "web", "citation": "CSA Group. (2023). Matter 1.2 Specification Overview. csa-iot.org.", "url": "https://csa-iot.org/developer-resource/specifications-download-request/"}
+      ]
+    },
+    {
+      "week": 14,
+      "title": "โครงงาน IoT · Lab 6",
+      "type": "lab",
+      "clos": ["CLO2", "CLO4"],
+      "overview": [
+        "การพัฒนาโครงงาน IoT จำเป็นต้องผ่านกระบวนการออกแบบระบบที่มีโครงสร้าง เริ่มจากการกำหนด Use Case และ Requirements อย่างชัดเจน: ระบบต้องทำอะไร, วัดค่าอะไร, ควบคุมอะไร, ส่งข้อมูลไปไหน และมี User Interface อย่างไร จากนั้นออกแบบ System Architecture ที่ระบุ Hardware Components, Software Components, Communication Protocol และ Data Flow ระหว่าง Component แต่ละตัว การใช้ Block Diagram และ Sequence Diagram ช่วยให้เห็นภาพรวมของระบบและสื่อสารกับสมาชิกกลุ่มได้ชัดเจน",
+        "ใน Lab 6 นักศึกษาจะใช้ lab6_project_template.ino เป็นจุดเริ่มต้น Template นี้มีโครงสร้างที่ครบถ้วนสำหรับ IoT Project ประกอบด้วย WiFi Connection, MQTT Connection with Will Message, Sensor Reading, JSON Payload Generation (ด้วย ArduinoJson), Command Handler และ Loop ที่ Publish ข้อมูลทุก 5 วินาที กลุ่มต้องแก้ไขส่วน PROJECT_NAME, LOCATION, Pin Definitions และฟังก์ชัน publishSensorData() ให้ตรงกับ Hardware ของกลุ่ม รวมถึงเพิ่ม Logic การควบคุมใน loop()",
+        "หลักการ Engineering ที่สำคัญในการพัฒนา IoT Project: (1) Separation of Concerns แยก Sensor Reading, Business Logic และ Communication ออกจากกัน (2) Error Handling ตรวจสอบค่าเซนเซอร์ก่อนใช้ (isnan), ตรวจสอบ WiFi/MQTT Connection ใน loop() (3) Testing ทดสอบทีละ Component ก่อน Integrate (4) Documentation บันทึก Pin Connection, Topic Structure และ JSON Format ให้ชัดเจน (5) Scalability ออกแบบ Topic Structure ให้รองรับ Location และ Sensor หลายตัวในอนาคต"
+      ],
+      "key_concepts": [
+        {"term": "System Architecture", "definition": "การออกแบบโครงสร้างระบบโดยรวมที่ระบุ Component, Interface, Protocol และ Data Flow เป็น Blueprint ของระบบ IoT"},
+        {"term": "Block Diagram", "definition": "แผนภาพแสดงความสัมพันธ์ระหว่าง Component ในระบบ ใช้สื่อสาร Design ให้สมาชิกกลุ่มและ Stakeholder เข้าใจตรงกัน"},
+        {"term": "Will Message (MQTT)", "definition": "ข้อความที่ ESP32 ตั้งค่าไว้ล่วงหน้า Broker จะส่งโดยอัตโนมัติเมื่อ Client ขาดการเชื่อมต่อโดยไม่คาดคิด ใช้แจ้ง Status offline"},
+        {"term": "Separation of Concerns", "definition": "หลักการออกแบบซอฟต์แวร์ที่แยกแต่ละ Responsibility ออกเป็น Module อิสระ ทำให้ Debug และบำรุงรักษาง่ายขึ้น"},
+        {"term": "Prototype Development", "definition": "กระบวนการสร้าง Working Model เพื่อทดสอบความเป็นไปได้และ Functionality ก่อน Deploy จริง เน้น Speed-to-learn มากกว่า Production Quality"},
+        {"term": "JSON Payload", "definition": "ข้อมูลที่ส่งผ่าน MQTT ในรูปแบบ JSON เช่น {\"temperature\":28.5,\"humidity\":65.2} ใช้ ArduinoJson สร้างบน ESP32"}
+      ],
+      "references": [
+        {"type": "book", "citation": "Bahga, A., & Madisetti, V. (2014). Internet of Things: A Hands-On Approach (Ch. 6–8: IoT System Design). VPT.", "url": ""},
+        {"type": "book", "citation": "Hanes, D., Salgueiro, G., Grossetete, P., Barton, R., & Henry, J. (2017). IoT Fundamentals (Ch. 12: IoT Design Methodology). Cisco Press.", "url": ""},
+        {"type": "web", "citation": "Arduino Team. (2023). Arduino Project Hub — IoT Projects. create.arduino.cc.", "url": "https://projecthub.arduino.cc/"},
+        {"type": "web", "citation": "Espressif Systems. (2023). ESP-IDF Programming Guide: Best Practices. docs.espressif.com.", "url": "https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-guides/index.html"},
+        {"type": "book", "citation": "Buyya, R., & Dastjerdi, A.V. (Eds.). (2016). Internet of Things: Principles and Paradigms (Ch. 5: IoT Development Frameworks). Morgan Kaufmann.", "url": ""}
+      ]
+    },
+    {
+      "week": 15,
+      "title": "นำเสนอโครงงาน",
+      "type": "present",
+      "clos": ["CLO3", "CLO4"],
+      "overview": [
+        "การนำเสนอโครงงาน IoT ประกอบด้วย Demo ระบบที่ทำงานได้จริงและการอธิบายสิ่งที่เรียนรู้จากกระบวนการพัฒนา โครงสร้างการนำเสนอที่ดีควรครอบคลุม: (1) Problem Statement: ปัญหาที่ต้องการแก้ไขและความสำคัญ (2) System Architecture: ภาพรวมฮาร์ดแวร์ ซอฟต์แวร์ และการเชื่อมต่อ (3) Live Demo: แสดงการทำงานจริงของระบบ (4) Data Visualization: Dashboard แสดงข้อมูล Real-time (5) Challenges & Lessons Learned: ปัญหาที่พบและวิธีแก้ไข (6) Future Improvements: สิ่งที่จะพัฒนาต่อ เวลานำเสนอกลุ่มละ 10–15 นาที พร้อมตอบคำถาม",
+        "การเตรียมตัว: ทดสอบระบบก่อนวันนำเสนออย่างน้อย 1 วัน เตรียม Backup Video Recording ไว้กรณี Hardware มีปัญหา จัดทำ System Diagram ที่ชัดเจน บันทึก Source Code ไว้ใน GitHub หรือ Google Drive จัดทำเอกสารประกอบที่อธิบาย Topic Structure, API Key หรือ Credential ที่ใช้ (โดยไม่เปิดเผยข้อมูลที่ Sensitive) เกณฑ์การประเมิน: ความสมบูรณ์ของระบบ, ความเข้าใจทางเทคนิค, ความสามารถในการสื่อสาร และการทำงานเป็นทีม"
+      ],
+      "key_concepts": [
+        {"term": "Technical Presentation", "definition": "การนำเสนอผลงานทางเทคนิคที่สื่อสารให้ผู้ฟังเข้าใจทั้งสิ่งที่ทำและสิ่งที่เรียนรู้ สมดุลระหว่าง Technical Detail และ Big Picture"},
+        {"term": "Live Demo", "definition": "การสาธิตระบบที่ทำงานได้จริงต่อหน้าผู้ฟัง ต้องเตรียม Fallback Plan กรณีเทคโนโลยีมีปัญหา"},
+        {"term": "Lessons Learned", "definition": "การสรุปประสบการณ์และความรู้ที่ได้จากกระบวนการพัฒนา รวมถึงปัญหาที่พบและวิธีแก้ไข มีคุณค่าทางวิชาการสูง"}
+      ],
+      "references": [
+        {"type": "web", "citation": "ทบทวนเนื้อหาทั้งหมด สัปดาห์ที่ 1–14 และเตรียม Demo ระบบโครงงาน IoT ของกลุ่ม", "url": ""}
+      ]
+    },
+    {
+      "week": 16,
+      "title": "สรุปรายวิชาและอนาคต IoT — Industry 4.0, AIoT",
+      "type": "lecture",
+      "clos": ["CLO1"],
+      "overview": [
+        "Industry 4.0 หรือการปฏิวัติอุตสาหกรรมครั้งที่ 4 ถูกนิยามโดย Klaus Schwab ผู้ก่อตั้ง World Economic Forum ในปี ค.ศ. 2016 ว่าเป็นการหลอมรวมของเทคโนโลยีทางกายภาพ ดิจิทัล และชีวภาพ IoT เป็นหนึ่งในเทคโนโลยีหลักของ Industry 4.0 ร่วมกับ AI/ML, Cloud Computing, Robotics, 3D Printing และ Blockchain เป้าหมายคือการสร้าง 'Smart Factory' ที่ Machine สื่อสารกัน ตัดสินใจอัตโนมัติ และ Adapt กับการเปลี่ยนแปลงได้โดยไม่ต้องพึ่งมนุษย์ในทุกขั้นตอน (Schwab, 2017)",
+        "AIoT (Artificial Intelligence of Things) คือการหลอมรวม AI เข้ากับ IoT เพื่อให้อุปกรณ์มีความสามารถในการเรียนรู้และตัดสินใจโดยอัตโนมัติ ตัวอย่าง เช่น Smart Camera ที่ทำ Facial Recognition บน Edge, Smart Speaker ที่ประมวลผล Natural Language Processing และ Predictive Maintenance ที่ ML Model วิเคราะห์ Vibration Pattern เพื่อทำนายการเสียหายของเครื่องจักร เทรนด์ที่สำคัญ ได้แก่ 5G IoT (Latency < 1 ms), Digital Twin at Scale, Autonomous Vehicles และ Smart Grid ที่ใช้ AI จัดการการผลิตและบริโภคไฟฟ้า",
+        "ประเด็น Ethics และ Privacy ของ IoT เป็นสิ่งที่นักพัฒนาต้องตระหนัก การเก็บข้อมูลพฤติกรรมผู้ใช้โดยไม่ได้รับความยินยอม การใช้ข้อมูล Biometric (ลายนิ้วมือ ใบหน้า) โดยไม่มีมาตรการป้องกัน และ Surveillance IoT ล้วนมีผลกระทบต่อสิทธิและเสรีภาพส่วนบุคคล กฎหมาย GDPR ในยุโรป และ PDPA (Personal Data Protection Act) ของประเทศไทย กำหนดให้ผู้พัฒนาระบบ IoT ที่เก็บข้อมูลส่วนบุคคลต้องปฏิบัติตามหลักการ Data Minimization, Purpose Limitation และ Security โดยกำหนด (อิงตาม พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 ซึ่งมีผลบังคับใช้เต็มรูปแบบตั้งแต่ปี 2565)"
+      ],
+      "key_concepts": [
+        {"term": "Industry 4.0", "definition": "การปฏิวัติอุตสาหกรรมครั้งที่ 4 ที่รวม IoT, AI, Cloud, Robotics เพื่อสร้าง Smart Factory ที่ Automate และ Self-optimize"},
+        {"term": "AIoT", "definition": "การหลอมรวม AI กับ IoT ให้อุปกรณ์ประมวลผล ML บน Edge ได้ เช่น การจดจำใบหน้า การตรวจจับความผิดปกติแบบ Real-time"},
+        {"term": "Digital Twin at Scale", "definition": "การสร้าง Digital Twin ครอบคลุมทั้งโรงงาน เมือง หรือประเทศ เพื่อ Simulate นโยบายก่อน Implement จริง"},
+        {"term": "5G IoT", "definition": "การใช้เครือข่าย 5G (Latency < 1ms, Bandwidth > 10 Gbps) เปิดศักยภาพใหม่ เช่น Remote Surgery, Autonomous Vehicle, Massive IoT"},
+        {"term": "PDPA", "definition": "พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 กำหนดหลักการประมวลผลข้อมูลส่วนบุคคล บังคับกับผู้พัฒนาระบบ IoT ที่เก็บข้อมูล User"},
+        {"term": "Privacy by Design", "definition": "หลักการออกแบบระบบโดยคำนึงถึง Privacy ตั้งแต่ต้น ไม่ใช่เพิ่มภายหลัง เช่น เก็บข้อมูลเท่าที่จำเป็น (Data Minimization)"}
+      ],
+      "references": [
+        {"type": "book", "citation": "Schwab, K. (2017). The Fourth Industrial Revolution. Crown Business.", "url": ""},
+        {"type": "article", "citation": "Zhang, D., & Cao, J. (2021). The AI of Things: A Survey. IEEE Transactions on Neural Networks and Learning Systems, 32(6), 2423–2444.", "url": ""},
+        {"type": "article", "citation": "Shi, W., Cao, J., Zhang, Q., Li, Y., & Xu, L. (2016). Edge computing: Vision and challenges. IEEE Internet of Things Journal, 3(5), 637–646.", "url": "https://doi.org/10.1109/JIOT.2016.2579198"},
+        {"type": "web", "citation": "สำนักงานคณะกรรมการคุ้มครองข้อมูลส่วนบุคคล. (2565). พระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562. pdpc.or.th.", "url": "https://www.pdpc.or.th/"},
+        {"type": "book", "citation": "Buyya, R., & Dastjerdi, A.V. (Eds.). (2016). Internet of Things: Principles and Paradigms (Ch. 19–20: Future Trends). Morgan Kaufmann.", "url": ""}
+      ]
+    },
+    {
+      "week": 17,
+      "title": "สอบปลายภาค",
+      "type": "exam",
+      "clos": ["CLO1"],
+      "overview": [
+        "การสอบปลายภาคครอบคลุมเนื้อหาทั้งหมดของรายวิชา โดยเน้นที่สัปดาห์ที่ 9–16 เพิ่มเติมจากเนื้อหาพื้นฐานสัปดาห์ที่ 1–7 ขอบเขตครอบคลุม Cloud IoT Platforms (AWS IoT, Firebase, Azure), Data Pipeline, Data Analysis, IoT Security (OWASP Top 10, TLS/SSL, CIA Triad), IoT Applications และแนวโน้มอนาคต (Industry 4.0, AIoT)",
+        "ขอบเขตที่ควรเตรียมตัว: (1) เปรียบเทียบ Cloud Platforms AWS IoT / Firebase / Azure IoT (2) ออกแบบ Data Pipeline สำหรับ Use Case ที่กำหนด (3) OWASP IoT Top 10 และมาตรการป้องกัน (4) TLS vs Plain MQTT เปรียบเทียบ Security (5) IoT Applications อย่างน้อย 3 ภาคส่วน (6) Industry 4.0 และบทบาทของ IoT (7) การวิเคราะห์โจทย์ปัญหา IoT เพื่อออกแบบ Architecture ที่เหมาะสม"
+      ],
+      "key_concepts": [],
+      "references": [
+        {"type": "web", "citation": "ทบทวนเนื้อหาสัปดาห์ที่ 1–16 รวมถึง Lecture Notes, Lab 1–6 Source Code และแหล่งอ้างอิงประจำสัปดาห์", "url": ""}
+      ]
+    }
+  ]
+}

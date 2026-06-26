@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>07-034-260 อินเทอร์เน็ตผสานสรรพสิ่ง — Internet of Things</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ====== STICKY NAVIGATION ====== -->
+  <header id="header">
+    <nav class="container nav">
+      <div class="nav-brand">
+        <span class="nav-code">07-034-260</span>
+        <span class="nav-name">อินเทอร์เน็ตผสานสรรพสิ่ง</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#overview" class="nav-link">ภาพรวม</a></li>
+        <li><a href="#schedule" class="nav-link">ตารางเรียน</a></li>
+        <li><a href="#lab" class="nav-link">ปฏิบัติการ</a></li>
+        <li><a href="#assessment" class="nav-link">การประเมิน</a></li>
+        <li><a href="#tools" class="nav-link">เครื่องมือ</a></li>
+        <li><a href="#reading" class="nav-link">เนื้อหา</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="เมนู">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="nav-mobile" id="nav-mobile">
+      <a href="#overview" class="nav-mobile-link">ภาพรวม</a>
+      <a href="#schedule" class="nav-mobile-link">ตารางเรียน</a>
+      <a href="#lab" class="nav-mobile-link">ปฏิบัติการ</a>
+      <a href="#assessment" class="nav-mobile-link">การประเมิน</a>
+      <a href="#tools" class="nav-mobile-link">เครื่องมือ</a>
+      <a href="#reading" class="nav-mobile-link">เนื้อหา</a>
+    </div>
+  </header>
+
+  <!-- ====== HERO / OVERVIEW ====== -->
+  <section id="overview" class="hero">
+    <div class="hero-bg-pattern"></div>
+    <div class="container hero-content">
+
+      <div class="hero-top fade-in">
+        <span class="hero-badge">
+          <span class="badge-dot"></span>
+          รหัสวิชา 07-034-260 · ภาคเรียนที่ 1 ปีการศึกษา 2569
+        </span>
+      </div>
+
+      <h1 class="hero-title fade-in fade-delay-1">อินเทอร์เน็ตผสานสรรพสิ่ง</h1>
+      <p class="hero-en fade-in fade-delay-1">Internet of Things</p>
+
+      <div class="info-chips fade-in fade-delay-2">
+        <span class="chip chip-credit">3(2-2-5) หน่วยกิต</span>
+        <span class="chip">ชั้นปีที่ 4</span>
+        <span class="chip">บรรยาย 2 ชม./สัปดาห์</span>
+        <span class="chip">ปฏิบัติ 2 ชม./สัปดาห์</span>
+        <span class="chip">ศึกษาด้วยตนเอง 5 ชม./สัปดาห์</span>
+        <span class="chip chip-green">ไม่มีวิชาบังคับก่อน</span>
+      </div>
+
+      <p class="hero-faculty fade-in fade-delay-2">
+        คณะวิทยาการจัดการ มหาวิทยาลัยนราธิวาสราชนครินทร์
+      </p>
+
+      <!-- Instructor + Description -->
+      <div class="overview-grid fade-in fade-delay-3">
+        <div class="card instructor-card">
+          <div class="instructor-avatar">สส</div>
+          <div class="instructor-info">
+            <p class="instructor-label">อาจารย์ผู้สอน</p>
+            <p class="instructor-name">ดร.สุรเชษฐ์ สังขพันธ์</p>
+            <p class="instructor-meta">
+              <a href="mailto:surachet.sa@pnu.ac.th">surachet.sa@pnu.ac.th</a>
+            </p>
+            <p class="instructor-meta">เวลาให้คำปรึกษา: อังคาร 13:00–15:00 น.</p>
+          </div>
+        </div>
+
+        <div class="card description-card">
+          <p class="card-label">คำอธิบายรายวิชา</p>
+          <p>
+            หลักการของอินเทอร์เน็ตของสรรพสิ่ง เทคโนโลยีที่ช่วยให้สรรพสิ่งรับรู้ข้อมูลในบริบทแวดล้อม
+            เทคโนโลยีการสื่อสารทั้งแบบมีสายและไร้สาย เครือข่ายเซ็นเซอร์ การแลกเปลี่ยนข้อมูล
+            กรณีศึกษาแอปพลิเคชันเกี่ยวกับอินเทอร์เน็ตของสรรพสิ่งที่มีอยู่จริงในปัจจุบัน
+            การพัฒนาโปรแกรมประยุกต์เบื้องต้นสำหรับอินเทอร์เน็ตของสรรพสิ่ง
+          </p>
+        </div>
+      </div>
+
+      <!-- CLO Cards -->
+      <div class="clo-section fade-in fade-delay-4">
+        <p class="section-label">ผลลัพธ์การเรียนรู้ของรายวิชา (Course Learning Outcomes)</p>
+        <div class="clo-grid">
+          <div class="clo-card clo-1">
+            <span class="clo-num">CLO 1</span>
+            <p>วิเคราะห์ความต้องการทางธุรกิจและเลือกสถาปัตยกรรม IoT เทคโนโลยีการสื่อสาร และโปรโตคอลที่เหมาะสม (MQTT / CoAP / HTTP)</p>
+          </div>
+          <div class="clo-card clo-2">
+            <span class="clo-num">CLO 2</span>
+            <p>ออกแบบและพัฒนาต้นแบบระบบ IoT พื้นฐาน ด้วยเซนเซอร์ ไมโครคอนโทรลเลอร์ และการประมวลผลข้อมูลที่ Edge และ Cloud เพื่อแก้ปัญหาทางธุรกิจ</p>
+          </div>
+          <div class="clo-card clo-3">
+            <span class="clo-num">CLO 3</span>
+            <p>นำเสนอและสื่อสารโครงงาน IoT ได้อย่างมีประสิทธิภาพ ทั้งการพูดและการเขียน ด้วยสื่อการนำเสนอที่เหมาะสม</p>
+          </div>
+          <div class="clo-card clo-4">
+            <span class="clo-num">CLO 4</span>
+            <p>แสดงให้เห็นถึงความมีคุณธรรม วินัย และจรรยาบรรณวิชาชีพ พร้อมตระหนักถึงความมั่นคงปลอดภัยและความเป็นส่วนตัวของระบบ IoT</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ====== WEEKLY SCHEDULE ====== -->
+  <section id="schedule">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">ตารางการเรียนการสอน</h2>
+        <p class="section-desc">ตลอดภาคเรียน 17 สัปดาห์ แบ่งเป็นบรรยาย ปฏิบัติการ และการสอบ</p>
+      </div>
+
+      <div class="legend">
+        <span class="leg leg-lecture">● บรรยาย</span>
+        <span class="leg leg-lab">● ปฏิบัติการ</span>
+        <span class="leg leg-exam">● การสอบ</span>
+        <span class="leg leg-present">● นำเสนอ</span>
+      </div>
+
+      <div class="table-wrap">
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th class="th-week">สัปดาห์</th>
+              <th>หัวข้อการเรียนการสอน</th>
+              <th class="th-type">กิจกรรม</th>
+              <th class="th-clo">CLO</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="row-lec">
+              <td class="td-week">1</td>
+              <td>
+                <span class="topic-main">บทนำและภาพรวม IoT</span>
+                <span class="topic-sub">ประวัติ วิวัฒนาการ สถาปัตยกรรม และแอปพลิเคชัน</span>
+              </td>
+              <td><span class="type-badge type-lec">บรรยาย</span></td>
+              <td><span class="clo-pill">CLO1</span></td>
+            </tr>
+            <tr class="row-lec">
+              <td class="td-week">2</td>
+              <td>
+                <span class="topic-main">ฮาร์ดแวร์และอุปกรณ์ IoT</span>
+                <span class="topic-sub">Arduino, ESP32, Raspberry Pi, เซนเซอร์, แอคชูเอเตอร์</span>
+              </td>
+              <td><span class="type-badge type-lec">บรรยาย</span></td>
+              <td><span class="clo-pill">CLO1</span></td>
+            </tr>
+            <tr class="row-lab">
+              <td class="td-week">3</td>
+              <td>
+                <span class="topic-main">การเขียนโปรแกรม IoT <span class="lab-tag">Lab 1</span></span>
+                <span class="topic-sub">Arduino IDE, ESP32 setup, DHT22 sensor, LED/Relay control</span>
+              </td>
+              <td><span class="type-badge type-lab">ปฏิบัติ</span></td>
+              <td><span class="clo-pill">CLO2</span></td>
+            </tr>
+            <tr class="row-lec">
+              <td class="td-week">4</td>
+              <td>
+                <span class="topic-main">โปรโตคอลการสื่อสาร — ส่วนที่ 1</span>
+                <span class="topic-sub">HTTP/REST, WebSocket, Postman API testing</span>
+              </td>
+              <td><span class="type-badge type-lec">บรรยาย</span></td>
+              <td><span class="clo-pill">CLO1</span></td>
+            </tr>
+            <tr class="row-lab">
+              <td class="td-week">5</td>
+              <td>
+                <span class="topic-main">โปรโตคอลการสื่อสาร — ส่วนที่ 2 <span class="lab-tag">Lab 2</span></span>
+                <span class="topic-sub">MQTT Broker/Publisher/Subscriber, CoAP</span>
+              </td>
+              <td><span class="type-badge type-lab">ปฏิบัติ</span></td>
+              <td><span class="clo-pill">CLO1</span> <span class="clo-pill">CLO2</span></td>
+            </tr>
+            <tr class="row-lec">
+              <td class="td-week">6</td>
+              <td>
+                <span class="topic-main">การเชื่อมต่อเครือข่าย</span>
+                <span class="topic-sub">Wi-Fi, BLE, Zigbee, LoRa, NB-IoT</span>
+              </td>
+              <td><span class="type-badge type-lec">บรรยาย</span></td>
+              <td><span class="clo-pill">CLO1</span></td>
+            </tr>
+            <tr class="row-lab">
+              <td class="td-week">7</td>
+              <td>
+                <span class="topic-main">Edge Computing <span class="lab-tag">Lab 3</span></span>
+                <span class="topic-sub">Edge vs Cloud computing, Raspberry Pi data processing</span>
+              </td>
+              <td><span class="type-badge type-lab">ปฏิบัติ</span></td>
+              <td><span class="clo-pill">CLO2</span></td>
+            </tr>
+            <tr class="row-exam">
+              <td class="td-week">8</td>
+              <td>
+                <span class="topic-main">สอบกลางภาค</span>
+                <span class="topic-sub">ครอบคลุมเนื้อหาสัปดาห์ที่ 1–7</span>
+              </td>
+              <td><span class="type-badge type-exam">สอบ</span></td>
+              <td><span class="clo-pill">CLO1</span></td>
+            </tr>
+            <tr class="row-lec">
+              <td class="td-week">9</td>
+              <td>
+                <span class="topic-main">Cloud IoT Platforms</span>
+                <span class="topic-sub">AWS IoT Core, Google Firebase, Azure IoT Hub</span>
+              </td>
+              <td><span class="type-badge type-lec">บรรยาย</span></td>
+              <td><span class="clo-pill">CLO1</span> <span class="clo-pill">CLO2</span></td>
+            </tr>
+            <tr class="row-lab">
+              <td class="td-week">10</td>
+              <td>
+                <span class="topic-main">Cloud &amp; Data Pipeline <span class="lab-tag">Lab 4</span></span>
+                <span class="topic-sub">Grafana dashboard, Node-RED, LINE Notify</span>
+              </td>
+              <td><span class="type-badge type-lab">ปฏิบัติ</span></td>
+              <td><span class="clo-pill">CLO2</span></td>
+            </tr>
+            <tr class="row-lec">
+              <td class="td-week">11</td>
+              <td>
+                <span class="topic-main">การวิเคราะห์ข้อมูล IoT</span>
+                <span class="topic-sub">InfluxDB, time-series, สถิติพื้นฐาน, ML เบื้องต้น</span>
+              </td>
+              <td><span class="type-badge type-lec">บรรยาย</span></td>
+              <td><span class="clo-pill">CLO2</span></td>
+            </tr>
+            <tr class="row-lab">
+              <td class="td-week">12</td>
+              <td>
+                <span class="topic-main">ความมั่นคงปลอดภัย IoT <span class="lab-tag">Lab 5</span></span>
+                <span class="topic-sub">TLS/SSL encryption, Authentication, Authorization</span>
+              </td>
+              <td><span class="type-badge type-lab">ปฏิบัติ</span></td>
+              <td><span class="clo-pill">CLO1</span> <span class="clo-pill">CLO4</span></td>
+            </tr>
+            <tr class="row-lec">
+              <td class="td-week">13</td>
+              <td>
+                <span class="topic-main">แอปพลิเคชัน IoT</span>
+                <span class="topic-sub">Smart Home, Smart City, Industrial IoT, เกษตรกรรม IoT</span>
+              </td>
+              <td><span class="type-badge type-lec">บรรยาย</span></td>
+              <td><span class="clo-pill">CLO1</span></td>
+            </tr>
+            <tr class="row-lab">
+              <td class="td-week">14</td>
+              <td>
+                <span class="topic-main">โครงงาน IoT <span class="lab-tag">Lab 6</span></span>
+                <span class="topic-sub">ออกแบบ วางแผน พัฒนา และทดสอบต้นแบบ</span>
+              </td>
+              <td><span class="type-badge type-lab">ปฏิบัติ</span></td>
+              <td><span class="clo-pill">CLO2</span> <span class="clo-pill">CLO4</span></td>
+            </tr>
+            <tr class="row-present">
+              <td class="td-week">15</td>
+              <td>
+                <span class="topic-main">นำเสนอโครงงาน</span>
+                <span class="topic-sub">นำเสนอกลุ่ม สาธิตระบบ รับ feedback</span>
+              </td>
+              <td><span class="type-badge type-present">นำเสนอ</span></td>
+              <td><span class="clo-pill">CLO3</span> <span class="clo-pill">CLO4</span></td>
+            </tr>
+            <tr class="row-lec">
+              <td class="td-week">16</td>
+              <td>
+                <span class="topic-main">สรุปรายวิชาและอนาคต IoT</span>
+                <span class="topic-sub">Industry 4.0, AIoT, ทบทวนก่อนสอบ</span>
+              </td>
+              <td><span class="type-badge type-lec">บรรยาย</span></td>
+              <td><span class="clo-pill">CLO1</span></td>
+            </tr>
+            <tr class="row-exam">
+              <td class="td-week">17</td>
+              <td>
+                <span class="topic-main">สอบปลายภาค</span>
+                <span class="topic-sub">ครอบคลุมเนื้อหาทั้งภาคเรียน</span>
+              </td>
+              <td><span class="type-badge type-exam">สอบ</span></td>
+              <td><span class="clo-pill">CLO1</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== LAB ACTIVITIES ====== -->
+  <section id="lab">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">ปฏิบัติการ (Lab Activities)</h2>
+        <p class="section-desc">กิจกรรมปฏิบัติการ 6 ครั้งตลอดภาคเรียน ครั้งละ 2 ชั่วโมง คิดเป็น 20% ของคะแนนรวม</p>
+      </div>
+
+      <div class="lab-list">
+
+        <!-- Lab 1 -->
+        <details class="lab-card">
+          <summary class="lab-summary">
+            <div class="lab-meta">
+              <span class="lab-num lab-num-1">Lab 1</span>
+              <span class="lab-week-tag">สัปดาห์ที่ 3</span>
+            </div>
+            <div class="lab-head-info">
+              <p class="lab-title">การเขียนโปรแกรม IoT เบื้องต้น</p>
+              <p class="lab-subtitle">Arduino IDE · ESP32 · DHT22 · LED/Relay</p>
+            </div>
+            <span class="lab-chevron">&#9656;</span>
+          </summary>
+          <div class="lab-body">
+            <div class="lab-cols">
+              <div class="lab-col">
+                <h4 class="lab-col-title">วัตถุประสงค์</h4>
+                <ul class="lab-ul">
+                  <li>ติดตั้งและตั้งค่า Arduino IDE สำหรับบอร์ด ESP32</li>
+                  <li>เขียนโปรแกรมควบคุม LED และ Relay เบื้องต้น</li>
+                  <li>ต่อวงจรและอ่านค่าอุณหภูมิ/ความชื้นจากเซนเซอร์ DHT22</li>
+                  <li>แสดงผลข้อมูลเซนเซอร์ผ่าน Serial Monitor</li>
+                </ul>
+                <h4 class="lab-col-title">อุปกรณ์ที่ใช้</h4>
+                <div class="lab-tools-row">
+                  <span class="lab-tool">ESP32</span>
+                  <span class="lab-tool">DHT22</span>
+                  <span class="lab-tool">LED</span>
+                  <span class="lab-tool">Relay</span>
+                  <span class="lab-tool">Arduino IDE</span>
+                  <span class="lab-tool">สาย Jumper</span>
+                  <span class="lab-tool">Breadboard</span>
+                </div>
+              </div>
+              <div class="lab-col">
+                <h4 class="lab-col-title">ขั้นตอนการปฏิบัติ</h4>
+                <ol class="lab-ol">
+                  <li>ติดตั้ง Arduino IDE และเพิ่ม ESP32 board package</li>
+                  <li>ทดสอบ Blink LED พื้นฐานบน ESP32 (20 นาที)</li>
+                  <li>ต่อวงจร DHT22 กับ ESP32 ตาม Pinout diagram (15 นาที)</li>
+                  <li>เขียนโปรแกรมอ่านค่า DHT22 แสดงผลทาง Serial Monitor (30 นาที)</li>
+                  <li>เพิ่มเงื่อนไขควบคุม LED/Relay ตามค่าอุณหภูมิที่กำหนด (25 นาที)</li>
+                  <li>ทดสอบและบันทึกผลการทดลอง (10 นาที)</li>
+                </ol>
+                <div class="lab-deliverable">
+                  <span class="lab-del-label">ส่งงาน</span>
+                  <span>ไฟล์ .ino ที่สมบูรณ์ + ภาพถ่ายวงจร + ค่าที่อ่านได้จาก Serial Monitor</span>
+                </div>
+              </div>
+            </div>
+            <div class="lab-code-section">
+              <details class="code-details" data-file="lab1_basics.ino" ontoggle="loadCode(this)">
+                <summary class="code-toggle">&lt;/&gt; โค้ดตัวอย่าง <span class="code-toggle-file">lab1_basics.ino</span></summary>
+                <div class="code-wrap">
+                  <div class="code-bar">
+                    <span class="code-bar-filename">lab1_basics.ino</span>
+                    <button class="btn-copy" onclick="copyCode(this)">คัดลอก</button>
+                  </div>
+                  <pre class="code-pre">กำลังโหลด...</pre>
+                </div>
+              </details>
+            </div>
+          </div>
+        </details>
+
+        <!-- Lab 2 -->
+        <details class="lab-card">
+          <summary class="lab-summary">
+            <div class="lab-meta">
+              <span class="lab-num lab-num-2">Lab 2</span>
+              <span class="lab-week-tag">สัปดาห์ที่ 5</span>
+            </div>
+            <div class="lab-head-info">
+              <p class="lab-title">โปรโตคอล MQTT สำหรับ IoT</p>
+              <p class="lab-subtitle">Mosquitto Broker · MQTT Explorer · Publish/Subscribe</p>
+            </div>
+            <span class="lab-chevron">&#9656;</span>
+          </summary>
+          <div class="lab-body">
+            <div class="lab-cols">
+              <div class="lab-col">
+                <h4 class="lab-col-title">วัตถุประสงค์</h4>
+                <ul class="lab-ul">
+                  <li>เข้าใจหลักการ Publish/Subscribe ของ MQTT protocol</li>
+                  <li>ติดตั้งและใช้งาน Mosquitto MQTT Broker</li>
+                  <li>เขียนโปรแกรม ESP32 ส่งข้อมูลเซนเซอร์ผ่าน MQTT</li>
+                  <li>รับและแสดงผลข้อมูลบน MQTT client</li>
+                </ul>
+                <h4 class="lab-col-title">อุปกรณ์ที่ใช้</h4>
+                <div class="lab-tools-row">
+                  <span class="lab-tool">ESP32</span>
+                  <span class="lab-tool">DHT22</span>
+                  <span class="lab-tool">Mosquitto</span>
+                  <span class="lab-tool">MQTT Explorer</span>
+                  <span class="lab-tool">VS Code</span>
+                </div>
+              </div>
+              <div class="lab-col">
+                <h4 class="lab-col-title">ขั้นตอนการปฏิบัติ</h4>
+                <ol class="lab-ol">
+                  <li>ติดตั้ง Mosquitto broker บน PC และทดสอบ (15 นาที)</li>
+                  <li>ทดสอบ Publish/Subscribe ด้วย MQTT Explorer (20 นาที)</li>
+                  <li>เพิ่ม PubSubClient library ใน Arduino IDE (10 นาที)</li>
+                  <li>เขียนโปรแกรม ESP32 เชื่อมต่อ Wi-Fi และส่งข้อมูล DHT22 ผ่าน MQTT (30 นาที)</li>
+                  <li>ทดสอบรับข้อมูลบน MQTT Explorer และตรวจสอบ Topic (15 นาที)</li>
+                  <li>บันทึกผลและสรุป (10 นาที)</li>
+                </ol>
+                <div class="lab-deliverable">
+                  <span class="lab-del-label">ส่งงาน</span>
+                  <span>ไฟล์ .ino + ภาพ screenshot จาก MQTT Explorer ที่แสดง Topic และข้อมูลเซนเซอร์</span>
+                </div>
+              </div>
+            </div>
+            <div class="lab-code-section">
+              <details class="code-details" data-file="lab2_mqtt.ino" ontoggle="loadCode(this)">
+                <summary class="code-toggle">&lt;/&gt; โค้ดตัวอย่าง <span class="code-toggle-file">lab2_mqtt.ino</span></summary>
+                <div class="code-wrap">
+                  <div class="code-bar">
+                    <span class="code-bar-filename">lab2_mqtt.ino</span>
+                    <button class="btn-copy" onclick="copyCode(this)">คัดลอก</button>
+                  </div>
+                  <pre class="code-pre">กำลังโหลด...</pre>
+                </div>
+              </details>
+            </div>
+          </div>
+        </details>
+
+        <!-- Lab 3 -->
+        <details class="lab-card">
+          <summary class="lab-summary">
+            <div class="lab-meta">
+              <span class="lab-num lab-num-3">Lab 3</span>
+              <span class="lab-week-tag">สัปดาห์ที่ 7</span>
+            </div>
+            <div class="lab-head-info">
+              <p class="lab-title">Edge Computing ด้วย Node-RED</p>
+              <p class="lab-subtitle">Raspberry Pi 4/NodeMCU · Node-RED · MQTT · Dashboard</p>
+            </div>
+            <span class="lab-chevron">&#9656;</span>
+          </summary>
+          <div class="lab-body">
+            <div class="lab-cols">
+              <div class="lab-col">
+                <h4 class="lab-col-title">วัตถุประสงค์</h4>
+                <ul class="lab-ul">
+                  <li>เปรียบเทียบความแตกต่างระหว่าง Edge Computing และ Cloud Computing</li>
+                  <li>ติดตั้งและใช้งาน Node-RED บน Raspberry Pi 4/NodeMCU</li>
+                  <li>สร้าง Flow รับข้อมูลจาก MQTT และประมวลผลที่ Edge</li>
+                  <li>แสดงผลข้อมูลบน Node-RED Dashboard แบบ Real-time</li>
+                </ul>
+                <h4 class="lab-col-title">อุปกรณ์ที่ใช้</h4>
+                <div class="lab-tools-row">
+                  <span class="lab-tool">Raspberry Pi 4/NodeMCU</span>
+                  <span class="lab-tool">ESP32 + DHT22</span>
+                  <span class="lab-tool">Node-RED</span>
+                  <span class="lab-tool">Mosquitto</span>
+                </div>
+              </div>
+              <div class="lab-col">
+                <h4 class="lab-col-title">ขั้นตอนการปฏิบัติ</h4>
+                <ol class="lab-ol">
+                  <li>ติดตั้ง Node-RED บน Raspberry Pi 4/NodeMCU (10 นาที)</li>
+                  <li>สร้าง Flow เชื่อมต่อ MQTT input node กับ Broker (20 นาที)</li>
+                  <li>เพิ่ม Function node สำหรับกรองและแปลงข้อมูล (20 นาที)</li>
+                  <li>เพิ่ม Switch node ตั้งเงื่อนไข trigger alert (15 นาที)</li>
+                  <li>ติดตั้ง node-red-dashboard และสร้าง Gauge/Chart (20 นาที)</li>
+                  <li>ทดสอบระบบและบันทึกผล (15 นาที)</li>
+                </ol>
+                <div class="lab-deliverable">
+                  <span class="lab-del-label">ส่งงาน</span>
+                  <span>ไฟล์ Node-RED flow (.json) + screenshot Dashboard ที่แสดงข้อมูล Real-time</span>
+                </div>
+              </div>
+            </div>
+            <div class="lab-code-section">
+              <details class="code-details" data-file="lab3_nodered_flow.json" ontoggle="loadCode(this)">
+                <summary class="code-toggle">&lt;/&gt; โค้ดตัวอย่าง <span class="code-toggle-file">lab3_nodered_flow.json</span></summary>
+                <div class="code-wrap">
+                  <div class="code-bar">
+                    <span class="code-bar-filename">lab3_nodered_flow.json</span>
+                    <button class="btn-copy" onclick="copyCode(this)">คัดลอก</button>
+                  </div>
+                  <pre class="code-pre">กำลังโหลด...</pre>
+                </div>
+              </details>
+            </div>
+          </div>
+        </details>
+
+        <!-- Lab 4 -->
+        <details class="lab-card">
+          <summary class="lab-summary">
+            <div class="lab-meta">
+              <span class="lab-num lab-num-4">Lab 4</span>
+              <span class="lab-week-tag">สัปดาห์ที่ 10</span>
+            </div>
+            <div class="lab-head-info">
+              <p class="lab-title">Cloud IoT &amp; Data Pipeline</p>
+              <p class="lab-subtitle">Google Firebase · Grafana · LINE Notify · Real-time Dashboard</p>
+            </div>
+            <span class="lab-chevron">&#9656;</span>
+          </summary>
+          <div class="lab-body">
+            <div class="lab-cols">
+              <div class="lab-col">
+                <h4 class="lab-col-title">วัตถุประสงค์</h4>
+                <ul class="lab-ul">
+                  <li>เชื่อมต่อ ESP32 กับ Google Firebase Realtime Database</li>
+                  <li>ส่งข้อมูลเซนเซอร์ขึ้น Cloud แบบ Real-time</li>
+                  <li>สร้าง Dashboard แสดงกราฟด้วย Grafana</li>
+                  <li>ตั้งค่าแจ้งเตือนเมื่อค่าเกินเกณฑ์ผ่าน LINE Notify</li>
+                </ul>
+                <h4 class="lab-col-title">อุปกรณ์ที่ใช้</h4>
+                <div class="lab-tools-row">
+                  <span class="lab-tool">ESP32 + DHT22</span>
+                  <span class="lab-tool">Google Firebase</span>
+                  <span class="lab-tool">Grafana</span>
+                  <span class="lab-tool">LINE Notify</span>
+                  <span class="lab-tool">Node-RED</span>
+                </div>
+              </div>
+              <div class="lab-col">
+                <h4 class="lab-col-title">ขั้นตอนการปฏิบัติ</h4>
+                <ol class="lab-ol">
+                  <li>สร้าง Firebase project และ Realtime Database (10 นาที)</li>
+                  <li>เขียนโปรแกรม ESP32 ส่งข้อมูลขึ้น Firebase (25 นาที)</li>
+                  <li>ติดตั้ง Grafana และเชื่อมต่อ data source (15 นาที)</li>
+                  <li>สร้าง Panel กราฟอุณหภูมิและความชื้น (20 นาที)</li>
+                  <li>สร้าง LINE Notify Token และตั้งค่าแจ้งเตือนใน Node-RED (20 นาที)</li>
+                  <li>ทดสอบระบบ End-to-End และบันทึกผล (10 นาที)</li>
+                </ol>
+                <div class="lab-deliverable">
+                  <span class="lab-del-label">ส่งงาน</span>
+                  <span>ไฟล์ .ino + screenshot Firebase Database + Grafana Dashboard + LINE Notify ที่ได้รับ</span>
+                </div>
+              </div>
+            </div>
+            <div class="lab-code-section">
+              <details class="code-details" data-file="lab4_firebase.ino" ontoggle="loadCode(this)">
+                <summary class="code-toggle">&lt;/&gt; โค้ดตัวอย่าง <span class="code-toggle-file">lab4_firebase.ino</span></summary>
+                <div class="code-wrap">
+                  <div class="code-bar">
+                    <span class="code-bar-filename">lab4_firebase.ino</span>
+                    <button class="btn-copy" onclick="copyCode(this)">คัดลอก</button>
+                  </div>
+                  <pre class="code-pre">กำลังโหลด...</pre>
+                </div>
+              </details>
+            </div>
+          </div>
+        </details>
+
+        <!-- Lab 5 -->
+        <details class="lab-card">
+          <summary class="lab-summary">
+            <div class="lab-meta">
+              <span class="lab-num lab-num-5">Lab 5</span>
+              <span class="lab-week-tag">สัปดาห์ที่ 12</span>
+            </div>
+            <div class="lab-head-info">
+              <p class="lab-title">ความมั่นคงปลอดภัย IoT</p>
+              <p class="lab-subtitle">TLS/SSL · MQTT Authentication · Certificate · Encryption</p>
+            </div>
+            <span class="lab-chevron">&#9656;</span>
+          </summary>
+          <div class="lab-body">
+            <div class="lab-cols">
+              <div class="lab-col">
+                <h4 class="lab-col-title">วัตถุประสงค์</h4>
+                <ul class="lab-ul">
+                  <li>สาธิตช่องโหว่ของ MQTT ที่ไม่มีการเข้ารหัส</li>
+                  <li>สร้างและตั้งค่า TLS/SSL Certificate สำหรับ Mosquitto</li>
+                  <li>เปลี่ยน ESP32 ให้ส่งข้อมูลผ่าน MQTT over TLS (Port 8883)</li>
+                  <li>เพิ่มระบบ Username/Password Authentication</li>
+                </ul>
+                <h4 class="lab-col-title">อุปกรณ์ที่ใช้</h4>
+                <div class="lab-tools-row">
+                  <span class="lab-tool">ESP32</span>
+                  <span class="lab-tool">Mosquitto TLS</span>
+                  <span class="lab-tool">OpenSSL</span>
+                  <span class="lab-tool">Wireshark</span>
+                  <span class="lab-tool">MQTT Explorer</span>
+                </div>
+              </div>
+              <div class="lab-col">
+                <h4 class="lab-col-title">ขั้นตอนการปฏิบัติ</h4>
+                <ol class="lab-ol">
+                  <li>ดักจับ packet MQTT ธรรมดาด้วย Wireshark เพื่อดูข้อมูลที่ถูก expose (15 นาที)</li>
+                  <li>สร้าง CA Certificate และ Server Certificate ด้วย OpenSSL (20 นาที)</li>
+                  <li>ตั้งค่า Mosquitto ให้ใช้ TLS บน Port 8883 (15 นาที)</li>
+                  <li>แก้ไขโปรแกรม ESP32 ให้ใช้ WiFiClientSecure + MQTT TLS (25 นาที)</li>
+                  <li>เพิ่ม Username/Password ใน Mosquitto ACL (10 นาที)</li>
+                  <li>ทดสอบดักจับ packet ใหม่และยืนยันว่าข้อมูลถูกเข้ารหัส (15 นาที)</li>
+                </ol>
+                <div class="lab-deliverable">
+                  <span class="lab-del-label">ส่งงาน</span>
+                  <span>ไฟล์ .ino (TLS version) + ภาพ Wireshark ก่อน/หลัง + mosquitto.conf ที่ตั้งค่าแล้ว</span>
+                </div>
+              </div>
+            </div>
+            <div class="lab-code-section">
+              <details class="code-details" data-file="lab5_tls_mqtt.ino" ontoggle="loadCode(this)">
+                <summary class="code-toggle">&lt;/&gt; โค้ดตัวอย่าง <span class="code-toggle-file">lab5_tls_mqtt.ino</span></summary>
+                <div class="code-wrap">
+                  <div class="code-bar">
+                    <span class="code-bar-filename">lab5_tls_mqtt.ino</span>
+                    <button class="btn-copy" onclick="copyCode(this)">คัดลอก</button>
+                  </div>
+                  <pre class="code-pre">กำลังโหลด...</pre>
+                </div>
+              </details>
+            </div>
+          </div>
+        </details>
+
+        <!-- Lab 6 -->
+        <details class="lab-card">
+          <summary class="lab-summary">
+            <div class="lab-meta">
+              <span class="lab-num lab-num-6">Lab 6</span>
+              <span class="lab-week-tag">สัปดาห์ที่ 14</span>
+            </div>
+            <div class="lab-head-info">
+              <p class="lab-title">โครงงาน IoT — พัฒนาต้นแบบ</p>
+              <p class="lab-subtitle">System Design · Prototype · Testing · Documentation</p>
+            </div>
+            <span class="lab-chevron">&#9656;</span>
+          </summary>
+          <div class="lab-body">
+            <div class="lab-cols">
+              <div class="lab-col">
+                <h4 class="lab-col-title">วัตถุประสงค์</h4>
+                <ul class="lab-ul">
+                  <li>วางแผนและออกแบบระบบ IoT สำหรับโครงงานกลุ่ม (3–4 คน)</li>
+                  <li>พัฒนา Firmware สำหรับ ESP32 และเชื่อมต่อกับ Cloud</li>
+                  <li>ทดสอบระบบ End-to-End และแก้ไขปัญหาที่พบ</li>
+                  <li>จัดทำเอกสารประกอบโครงงาน</li>
+                </ul>
+                <h4 class="lab-col-title">ตัวอย่างหัวข้อโครงงาน</h4>
+                <div class="lab-tools-row">
+                  <span class="lab-tool">Smart Farm Monitor</span>
+                  <span class="lab-tool">ระบบ Smart Home</span>
+                  <span class="lab-tool">ระบบตรวจสอบสภาพแวดล้อม</span>
+                  <span class="lab-tool">ระบบรดน้ำอัตโนมัติ</span>
+                  <span class="lab-tool">ระบบรักษาความปลอดภัย</span>
+                </div>
+              </div>
+              <div class="lab-col">
+                <h4 class="lab-col-title">ขั้นตอนการปฏิบัติ</h4>
+                <ol class="lab-ol">
+                  <li>จัดกลุ่ม กำหนดหัวข้อ และวาด System Architecture Diagram (20 นาที)</li>
+                  <li>กำหนด Hardware components และ Wiring diagram (15 นาที)</li>
+                  <li>แบ่งหน้าที่สมาชิก และเริ่มพัฒนา Firmware ESP32 (40 นาที)</li>
+                  <li>เชื่อมต่อกับ Cloud platform และทดสอบการส่งข้อมูล (20 นาที)</li>
+                  <li>สรุปปัญหาที่พบและแผนการแก้ไข (5 นาที)</li>
+                </ol>
+                <div class="lab-deliverable">
+                  <span class="lab-del-label">ส่งงาน</span>
+                  <span>System Architecture Diagram + ต้นแบบที่ทำงานได้ + รายงานโครงงาน (นำเสนอสัปดาห์ที่ 15)</span>
+                </div>
+              </div>
+            </div>
+            <div class="lab-code-section">
+              <details class="code-details" data-file="lab6_project_template.ino" ontoggle="loadCode(this)">
+                <summary class="code-toggle">&lt;/&gt; โค้ดตัวอย่าง <span class="code-toggle-file">lab6_project_template.ino</span></summary>
+                <div class="code-wrap">
+                  <div class="code-bar">
+                    <span class="code-bar-filename">lab6_project_template.ino</span>
+                    <button class="btn-copy" onclick="copyCode(this)">คัดลอก</button>
+                  </div>
+                  <pre class="code-pre">กำลังโหลด...</pre>
+                </div>
+              </details>
+            </div>
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== ASSESSMENT ====== -->
+  <section id="assessment" class="section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">การประเมินผลและเกณฑ์การให้คะแนน</h2>
+        <p class="section-desc">คะแนนรวม 100 คะแนน แบ่งตามผลลัพธ์การเรียนรู้</p>
+      </div>
+
+      <div class="assess-grid">
+
+        <div class="assess-item" data-pct="50">
+          <div class="assess-row">
+            <div class="assess-left">
+              <p class="assess-name">สอบกลางภาค + สอบปลายภาค</p>
+              <p class="assess-detail">กลางภาค 20% + ปลายภาค 30%</p>
+            </div>
+            <div class="assess-right">
+              <span class="assess-clo-tag">CLO1</span>
+              <span class="assess-pct">50%</span>
+            </div>
+          </div>
+          <div class="bar-wrap"><div class="bar" style="--w:50%;--c:#1e3a8a"></div></div>
+        </div>
+
+        <div class="assess-item" data-pct="20">
+          <div class="assess-row">
+            <div class="assess-left">
+              <p class="assess-name">กิจกรรมปฏิบัติ Lab 1–6</p>
+              <p class="assess-detail">Lab ทั้ง 6 ครั้งตลอดภาคเรียน</p>
+            </div>
+            <div class="assess-right">
+              <span class="assess-clo-tag">CLO2</span>
+              <span class="assess-pct">20%</span>
+            </div>
+          </div>
+          <div class="bar-wrap"><div class="bar" style="--w:20%;--c:#0d9488"></div></div>
+        </div>
+
+        <div class="assess-item" data-pct="10">
+          <div class="assess-row">
+            <div class="assess-left">
+              <p class="assess-name">โครงงาน IoT กลุ่ม</p>
+              <p class="assess-detail">โครงงานกลุ่ม 3–4 คน ออกแบบและสร้างระบบ IoT</p>
+            </div>
+            <div class="assess-right">
+              <span class="assess-clo-tag">CLO2</span>
+              <span class="assess-pct">10%</span>
+            </div>
+          </div>
+          <div class="bar-wrap"><div class="bar" style="--w:10%;--c:#0d9488"></div></div>
+        </div>
+
+        <div class="assess-item" data-pct="10">
+          <div class="assess-row">
+            <div class="assess-left">
+              <p class="assess-name">นำเสนอโครงงาน + รายงาน</p>
+              <p class="assess-detail">นำเสนอ 5% + รายงานเป็นลายลักษณ์อักษร 5%</p>
+            </div>
+            <div class="assess-right">
+              <span class="assess-clo-tag">CLO3</span>
+              <span class="assess-pct">10%</span>
+            </div>
+          </div>
+          <div class="bar-wrap"><div class="bar" style="--w:10%;--c:#7c3aed"></div></div>
+        </div>
+
+        <div class="assess-item" data-pct="10">
+          <div class="assess-row">
+            <div class="assess-left">
+              <p class="assess-name">ความรับผิดชอบ การมีส่วนร่วม และจรรยาบรรณ</p>
+              <p class="assess-detail">ความตรงต่อเวลา การมีส่วนร่วม และพฤติกรรมในชั้นเรียน</p>
+            </div>
+            <div class="assess-right">
+              <span class="assess-clo-tag">CLO4</span>
+              <span class="assess-pct">10%</span>
+            </div>
+          </div>
+          <div class="bar-wrap"><div class="bar" style="--w:10%;--c:#d97706"></div></div>
+        </div>
+
+      </div>
+
+      <!-- Grade Scale -->
+      <h3 class="subsection-title">เกณฑ์การตัดเกรด</h3>
+      <div class="grade-grid">
+        <div class="grade-card g-a">
+          <span class="grade-letter">A</span>
+          <span class="grade-score">≥ 80</span>
+        </div>
+        <div class="grade-card g-bplus">
+          <span class="grade-letter">B+</span>
+          <span class="grade-score">75–79</span>
+        </div>
+        <div class="grade-card g-b">
+          <span class="grade-letter">B</span>
+          <span class="grade-score">70–74</span>
+        </div>
+        <div class="grade-card g-cplus">
+          <span class="grade-letter">C+</span>
+          <span class="grade-score">65–69</span>
+        </div>
+        <div class="grade-card g-c">
+          <span class="grade-letter">C</span>
+          <span class="grade-score">60–64</span>
+        </div>
+        <div class="grade-card g-dplus">
+          <span class="grade-letter">D+</span>
+          <span class="grade-score">55–59</span>
+        </div>
+        <div class="grade-card g-d">
+          <span class="grade-letter">D</span>
+          <span class="grade-score">50–54</span>
+        </div>
+        <div class="grade-card g-f">
+          <span class="grade-letter">F</span>
+          <span class="grade-score">< 50</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ====== TOOLS & EQUIPMENT ====== -->
+  <section id="tools">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">เครื่องมือและอุปกรณ์ที่ใช้ในรายวิชา</h2>
+        <p class="section-desc">ฮาร์ดแวร์ ซอฟต์แวร์ และแพลตฟอร์มคลาวด์สำหรับการเรียนการสอน</p>
+      </div>
+
+      <div class="tools-grid">
+
+        <!-- Hardware -->
+        <div class="tools-group">
+          <h3 class="tools-group-title">
+            <svg class="tools-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="8" width="16" height="8" rx="1"/><path d="M8 8V6m8 2V6M8 16v2m8-2v2"/></svg>
+            ฮาร์ดแวร์
+          </h3>
+          <div class="tool-list">
+            <div class="tool-item">
+              <span class="tool-name">ESP32</span>
+              <span class="tool-desc">Development Board หลัก</span>
+            </div>
+            <div class="tool-item">
+              <span class="tool-name">Raspberry Pi 4/NodeMCU</span>
+              <span class="tool-desc">Edge Computing node</span>
+            </div>
+            <div class="tool-item">
+              <span class="tool-name">DHT22</span>
+              <span class="tool-desc">เซนเซอร์อุณหภูมิและความชื้น</span>
+            </div>
+            <div class="tool-item">
+              <span class="tool-name">BMP280</span>
+              <span class="tool-desc">เซนเซอร์ความดันอากาศ</span>
+            </div>
+            <div class="tool-item">
+              <span class="tool-name">PIR Sensor</span>
+              <span class="tool-desc">เซนเซอร์ตรวจจับการเคลื่อนไหว</span>
+            </div>
+            <div class="tool-item">
+              <span class="tool-name">Ultrasonic</span>
+              <span class="tool-desc">เซนเซอร์วัดระยะทาง</span>
+            </div>
+            <div class="tool-item">
+              <span class="tool-name">LED &amp; Relay</span>
+              <span class="tool-desc">แอคชูเอเตอร์</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Software -->
+        <div class="tools-group">
+          <h3 class="tools-group-title">
+            <svg class="tools-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><polyline points="8 9 12 13 16 9"/></svg>
+            ซอฟต์แวร์
+          </h3>
+          <div class="tool-list">
+            <div class="tool-item">
+              <span class="tool-name">Arduino IDE</span>
+              <span class="tool-desc">เขียนโปรแกรม ESP32</span>
+            </div>
+            <div class="tool-item">
+              <span class="tool-name">VS Code + PlatformIO</span>
+              <span class="tool-desc">IDE หลักสำหรับโปรเจกต์</span>
+            </div>
+            <div class="tool-item">
+              <span class="tool-name">Node-RED</span>
+              <span class="tool-desc">Visual flow-based programming</span>
+            </div>
+            <div class="tool-item">
+              <span class="tool-name">Mosquitto</span>
+              <span class="tool-desc">MQTT Broker</span>
+            </div>
+            <div class="tool-item">
+              <span class="tool-name">Grafana</span>
+              <span class="tool-desc">Dashboard &amp; Visualization</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cloud -->
+        <div class="tools-group">
+          <h3 class="tools-group-title">
+            <svg class="tools-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+            แพลตฟอร์มคลาวด์
+          </h3>
+          <div class="tool-list">
+            <div class="tool-item">
+              <span class="tool-name">AWS Free Tier</span>
+              <span class="tool-desc">AWS IoT Core, Lambda, S3</span>
+            </div>
+            <div class="tool-item">
+              <span class="tool-name">Google Firebase</span>
+              <span class="tool-desc">Realtime Database, Firestore</span>
+            </div>
+            <div class="tool-item">
+              <span class="tool-name">LINE Notify</span>
+              <span class="tool-desc">แจ้งเตือนผ่านแอปพลิเคชัน LINE</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== WEEKLY READING CONTENT ====== -->
+  <section id="reading">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-tag">Academic Resources</p>
+        <h2 class="section-title">เนื้อหาประจำสัปดาห์</h2>
+        <p class="section-desc">สรุปเนื้อหา แนวคิดสำคัญ และแหล่งอ้างอิงทางวิชาการสำหรับแต่ละสัปดาห์</p>
+      </div>
+      <div id="reading-list" class="reading-list fade-in">
+        <div class="reading-loading">
+          <div class="reading-spinner"></div>
+          <p>กำลังโหลดเนื้อหา…</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <p class="footer-course-name">
+          <span class="footer-code">07-034-260</span>
+          อินเทอร์เน็ตผสานสรรพสิ่ง
+        </p>
+        <p class="footer-sub">คณะวิทยาการจัดการ มหาวิทยาลัยนราธิวาสราชนครินทร์</p>
+        <p class="footer-sub">ภาคเรียนที่ 1 ปีการศึกษา 2569</p>
+      </div>
+      <div class="footer-right">
+        <p class="footer-instructor">ดร.สุรเชษฐ์ สังขพันธ์</p>
+        <p class="footer-contact-link"><a href="mailto:surachet.sa@pnu.ac.th">surachet.sa@pnu.ac.th</a></p>
+        <p class="footer-sub">เวลาให้คำปรึกษา: อังคาร 13:00–15:00 น.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2569 มหาวิทยาลัยนราธิวาสราชนครินทร์</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
